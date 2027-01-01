@@ -1,0 +1,10 @@
+Assert(0,LoadPackage("primgrp")=true);
+J:=PrimitiveGroup(266,1);;
+Assert(0,Size(J)=175560 and IsSimpleGroup(J));
+U:=SylowSubgroup(J,2);; N:=Normalizer(J,U);;
+Assert(0,IsElementaryAbelian(U) and Size(U)=8 and Size(N)=168);
+Assert(0,IsTransitive(N,Difference(Elements(U),[One(U)]),OnPoints));
+Print("J1 ", Size(J)," ",Size(U)," ",Size(N),"\n");
+Assert(0, Size(AutomorphismGroup(J))=Size(J));
+Print("outer 1\n");
+Print("OK\n"); QUIT;
