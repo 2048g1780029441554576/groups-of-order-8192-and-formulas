@@ -1,0 +1,934 @@
+n;Teil;Profil;Anzahl;Status;Weg
+0;A;;1;bestätigt;Simultanes Spektrum
+1;A;1;1;bestätigt;Simultanes Spektrum
+1;B3;1;1;bestätigt;Simultanes Spektrum
+1;H1(p=2);1;1;bestätigt;Simultanes Spektrum
+2;A;1,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+2;A;2;1;bestätigt;Simultanes Spektrum
+2;B3;1,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+2;B3;2;1;bestätigt;Simultanes Spektrum
+2;B9;1,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+2;H1(p=2);1,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+2;H1(p=2);2;2;bestätigt;Simultanes Spektrum
+3;A;1,1,1;1;bestätigt;Zyklisch
+3;A;2,1;3;bestätigt;Simultanes Spektrum und Kerninversion
+3;A;3;1;bestätigt;Simultanes Spektrum
+3;B3;1,1,1;1;bestätigt;Zyklisch
+3;B3;2,1;6;bestätigt;Simultanes Spektrum und Kerninversion
+3;B3;3;1;bestätigt;Simultanes Spektrum
+3;B9;1,1,1;1;bestätigt;Zyklisch
+3;B9;2,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+3;B27;1,1,1;1;bestätigt;Zyklisch
+3;H1(p=13);3;1;bestätigt;Simultanes Spektrum
+3;H1(p=2);1,1,1;1;bestätigt;Zyklisch
+3;H1(p=2);2,1;6;bestätigt;Simultanes Spektrum und Kerninversion
+3;H1(p=2);3;3;bestätigt;Simultanes Spektrum
+4;A;1,1,1,1;1;bestätigt;Zyklisch
+4;A;2,1,1;6;bestätigt;Affine Bahnen und Stabilisatoren
+4;A;2,2;3;bestätigt;Simultanes Spektrum und Kerninversion
+4;A;3,1;4;bestätigt;Simultanes Spektrum und Kerninversion
+4;A;4;1;bestätigt;Simultanes Spektrum
+4;B3;1,1,1,1;1;bestätigt;Zyklisch
+4;B3;2,1,1;15;bestätigt;Affine Bahnen und Stabilisatoren
+4;B3;2,2;6;bestätigt;Simultanes Spektrum und Kerninversion
+4;B3;3,1;11;bestätigt;Simultanes Spektrum und Kerninversion
+4;B3;4;1;bestätigt;Simultanes Spektrum
+4;B9;1,1,1,1;1;bestätigt;Zyklisch
+4;B9;2,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+4;B9;2,2;4;bestätigt;Simultanes Spektrum und Kerninversion
+4;B9;3,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+4;B27;1,1,1,1;1;bestätigt;Zyklisch
+4;B27;2,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+4;B81;1,1,1,1;1;bestätigt;Zyklisch
+4;H1(p=13);4;1;bestätigt;Simultanes Spektrum
+4;H1(p=2);1,1,1,1;1;bestätigt;Zyklisch
+4;H1(p=2);2,1,1;14;bestätigt;Affine Bahnen und Stabilisatoren
+4;H1(p=2);2,2;6;bestätigt;Simultanes Spektrum und Kerninversion
+4;H1(p=2);3,1;15;bestätigt;Simultanes Spektrum und Kerninversion
+4;H1(p=2);4;4;bestätigt;Simultanes Spektrum
+4;H1(p=5);4;1;bestätigt;Simultanes Spektrum
+4;H3(p=13);3;1;bestätigt;Bewegter Normalteiler und markierter Normalisator
+5;A;1,1,1,1,1;1;bestätigt;Zyklisch
+5;A;2,1,1,1;8;bestätigt;Affine Bahnen und Stabilisatoren
+5;A;2,1,2;7;bestätigt;Affine Bahnen und Stabilisatoren
+5;A;2,2,1;13;bestätigt;Affine Bahnen und Stabilisatoren
+5;A;2,3;1;bestätigt;Simultanes Spektrum und Kerninversion
+5;A;3,1,1;13;bestätigt;Affine Bahnen und Stabilisatoren
+5;A;3,2;17;bestätigt;Simultanes Spektrum und Kerninversion
+5;A;4,1;6;bestätigt;Simultanes Spektrum und Kerninversion
+5;A;5;1;bestätigt;Simultanes Spektrum
+5;B3;1,1,1,1,1;1;bestätigt;Zyklisch
+5;B3;2,1,1,1;30;bestätigt;Affine Bahnen und Stabilisatoren
+5;B3;2,1,2;18;bestätigt;Affine Bahnen und Stabilisatoren
+5;B3;2,2,1;36;bestätigt;Affine Bahnen und Stabilisatoren
+5;B3;2,3;1;bestätigt;Simultanes Spektrum und Kerninversion
+5;B3;3,1,1;58;bestätigt;Affine Bahnen und Stabilisatoren
+5;B3;3,2;80;bestätigt;Simultanes Spektrum und Kerninversion
+5;B3;4,1;17;bestätigt;Simultanes Spektrum und Kerninversion
+5;B3;5;1;bestätigt;Simultanes Spektrum
+5;B9;1,1,1,1,1;1;bestätigt;Zyklisch
+5;B9;2,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B9;2,2,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B9;2,3;1;bestätigt;Simultanes Spektrum und Kerninversion
+5;B9;3,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B9;3,2;7;bestätigt;Simultanes Spektrum und Kerninversion
+5;B9;4,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+5;B27;1,1,1,1,1;1;bestätigt;Zyklisch
+5;B27;2,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B27;2,2,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B27;3,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B81;1,1,1,1,1;1;bestätigt;Zyklisch
+5;B81;2,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+5;B243;1,1,1,1,1;1;bestätigt;Zyklisch
+5;H1(p=11);5;1;bestätigt;Simultanes Spektrum
+5;H1(p=13);4,1;1;bestätigt;Simultanes Spektrum
+5;H1(p=13);5;1;bestätigt;Simultanes Spektrum
+5;H1(p=2);1,1,1,1,1;1;bestätigt;Zyklisch
+5;H1(p=2);2,1,1,1;12;bestätigt;Affine Bahnen und Stabilisatoren
+5;H1(p=2);2,1,2;16;bestätigt;Affine Bahnen und Stabilisatoren
+5;H1(p=2);2,2,1;29;bestätigt;Affine Bahnen und Stabilisatoren
+5;H1(p=2);2,3;2;bestätigt;Simultanes Spektrum und Kerninversion
+5;H1(p=2);3,1,1;48;bestätigt;Affine Bahnen und Stabilisatoren
+5;H1(p=2);3,2;51;bestätigt;Simultanes Spektrum und Kerninversion
+5;H1(p=2);4,1;30;bestätigt;Simultanes Spektrum und Kerninversion
+5;H1(p=2);5;5;bestätigt;Simultanes Spektrum
+5;H1(p=5);4,1;1;bestätigt;Simultanes Spektrum
+5;H1(p=5);5;1;bestätigt;Simultanes Spektrum
+5;H3(p=13);4;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+6;A;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;A;2,1,1,1,1;9;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;2,1,2,1;24;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;2,2,1,1;35;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;2,2,2;21;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;2,3,1;11;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;3,1,1,1;24;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;3,1,2;100;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;3,2,1;153;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;3,3;36;bestätigt;Simultanes Spektrum und Kerninversion
+6;A;4,1,1;22;bestätigt;Affine Bahnen und Stabilisatoren
+6;A;4,2;60;bestätigt;Simultanes Spektrum und Kerninversion
+6;A;5,1;7;bestätigt;Simultanes Spektrum und Kerninversion
+6;A;6;1;bestätigt;Simultanes Spektrum
+6;B3;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;B3;2,1,1,1,1;27;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;2,1,2,1;114;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;2,2,1,1;120;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;2,2,2;54;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;2,3,1;33;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;3,1,1,1;174;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;3,1,2;919;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;3,2,1;1121;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;3,3;187;bestätigt;Simultanes Spektrum und Kerninversion
+6;B3;4,1,1;127;bestätigt;Affine Bahnen und Stabilisatoren
+6;B3;4,2;629;bestätigt;Simultanes Spektrum und Kerninversion
+6;B3;5,1;22;bestätigt;Simultanes Spektrum und Kerninversion
+6;B3;6;1;bestätigt;Simultanes Spektrum
+6;B9;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;B9;2,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;2,2,1,1;87;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;2,2,2;44;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;2,3,1;33;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;3,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;3,2,1;162;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;3,3;29;bestätigt;Simultanes Spektrum und Kerninversion
+6;B9;4,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B9;4,2;12;bestätigt;Simultanes Spektrum und Kerninversion
+6;B9;5,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+6;B27;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;B27;2,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;2,2,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;2,2,2;14;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;2,3,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;3,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;3,2,1;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B27;4,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B81;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;B81;2,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B81;2,2,1,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B81;3,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B243;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;B243;2,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;B729;1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;H1(p=11);6;1;bestätigt;Simultanes Spektrum
+6;H1(p=13);3,3;2;bestätigt;Simultanes Spektrum
+6;H1(p=13);4,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+6;H1(p=13);5,1;3;bestätigt;Simultanes Spektrum
+6;H1(p=13);6;4;bestätigt;Simultanes Spektrum
+6;H1(p=2);1,1,1,1,1,1;1;bestätigt;Zyklisch
+6;H1(p=2);2,1,1,1,1;17;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);2,1,2,1;33;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);2,2,1,1;48;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);2,2,2;48;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);2,3,1;19;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);3,1,1,1;52;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);3,1,2;170;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);3,2,1;419;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);3,3;86;bestätigt;Simultanes Spektrum und Kerninversion
+6;H1(p=2);4,1,1;120;bestätigt;Affine Bahnen und Stabilisatoren
+6;H1(p=2);4,2;225;bestätigt;Simultanes Spektrum und Kerninversion
+6;H1(p=2);5,1;50;bestätigt;Simultanes Spektrum und Kerninversion
+6;H1(p=2);6;6;bestätigt;Simultanes Spektrum
+6;H1(p=5);4,2;1;bestätigt;Simultanes Spektrum
+6;H1(p=5);5,1;3;bestätigt;Simultanes Spektrum
+6;H1(p=5);6;1;bestätigt;Simultanes Spektrum
+6;H1(p=7);6;1;bestätigt;Simultanes Spektrum
+6;H3(p=13);4,1;4;bestätigt;Bewegter Normalteiler und markierter Normalisator
+6;H3(p=13);5;4;bestätigt;Bewegter Normalteiler und markierter Normalisator
+7;A;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;A;2,1,1,1,1,1;8;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,1,2,1,1;88;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,1,2,2;15;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,2,1,1,1;72;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,2,2,1;116;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,2,3;4;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,3,1,1;29;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;2,3,2;58;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,1,1,1,1;25;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,1,2,1;621;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,2,1,1;544;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,2,2;3661;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,3,1;606;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;3,4;17;bestätigt;Simultanes Spektrum und Kerninversion
+7;A;4,1,1,1;50;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;4,1,2;730;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;4,2,1;1086;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;4,3;1361;bestätigt;Simultanes Spektrum und Kerninversion
+7;A;5,1,1;30;bestätigt;Affine Bahnen und Stabilisatoren
+7;A;5,2;178;bestätigt;Simultanes Spektrum und Kerninversion
+7;A;6,1;9;bestätigt;Simultanes Spektrum und Kerninversion
+7;A;7;1;bestätigt;Simultanes Spektrum
+7;B3;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B3;2,1,1,1,1,1;30;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,1,2,1,1;470;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,1,2,2;90;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,2,1,1,1;288;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,2,2,1;447;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,2,3;10;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,3,1,1;108;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;2,3,2;251;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,1,1,1,1;171;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,1,2,1;9396;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,2,1,1;6780;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,2,2;47433;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,3,1;5668;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;3,4;80;bestätigt;Simultanes Spektrum und Kerninversion
+7;B3;4,1,1,1;523;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;4,1,2;24680;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;4,2,1;23669;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;4,3;66387;bestätigt;Simultanes Spektrum und Kerninversion
+7;B3;5,1,1;206;bestätigt;Affine Bahnen und Stabilisatoren
+7;B3;5,2;4866;bestätigt;Simultanes Spektrum und Kerninversion
+7;B3;6,1;28;bestätigt;Simultanes Spektrum und Kerninversion
+7;B3;7;1;bestätigt;Simultanes Spektrum
+7;B9;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B9;2,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;2,2,1,1,1;213;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;2,2,2,1;335;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;2,2,3;9;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;2,3,1,1;123;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;2,3,2;251;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;3,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;3,2,1,1;498;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;3,2,2;2104;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;3,3,1;1155;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;3,4;29;bestätigt;Simultanes Spektrum und Kerninversion
+7;B9;4,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;4,2,1;924;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;4,3;209;bestätigt;Simultanes Spektrum und Kerninversion
+7;B9;5,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B9;5,2;15;bestätigt;Simultanes Spektrum und Kerninversion
+7;B9;6,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+7;B27;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B27;2,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;2,2,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;2,2,2,1;124;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;2,2,3;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;2,3,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;2,3,2;18;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;3,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;3,2,1,1;132;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;3,2,2;42;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;3,3,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;4,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;4,2,1;12;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B27;5,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B81;2,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;2,2,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;2,2,2,1;14;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;2,3,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;3,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;3,2,1,1;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B81;4,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B243;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B243;2,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B243;2,2,1,1,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B243;3,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B729;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;B729;2,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;B2187;1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;H1(p=1093);7;1;bestätigt;Simultanes Spektrum
+7;H1(p=11);6,1;1;bestätigt;Simultanes Spektrum
+7;H1(p=11);7;1;bestätigt;Simultanes Spektrum
+7;H1(p=13);3,3,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;H1(p=13);4,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;H1(p=13);4,3;8;bestätigt;Simultanes Spektrum
+7;H1(p=13);5,1,1;6;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;H1(p=13);5,2;3;bestätigt;Simultanes Spektrum
+7;H1(p=13);6,1;5;bestätigt;Simultanes Spektrum
+7;H1(p=13);7;4;bestätigt;Simultanes Spektrum
+7;H1(p=2);1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+7;H1(p=2);2,1,1,1,1,1;12;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,1,2,1,1;98;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,1,2,2;11;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,2,1,1,1;85;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,2,2,1;172;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,2,3;10;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,3,1,1;37;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);2,3,2;67;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,1,1,1,1;66;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,1,2,1;519;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,2,1,1;713;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,2,2;4899;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,3,1;1314;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);3,4;51;bestätigt;Simultanes Spektrum und Kerninversion
+7;H1(p=2);4,1,1,1;158;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);4,1,2;1031;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);4,2,1;2890;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);4,3;1525;bestätigt;Simultanes Spektrum und Kerninversion
+7;H1(p=2);5,1,1;232;bestätigt;Affine Bahnen und Stabilisatoren
+7;H1(p=2);5,2;751;bestätigt;Simultanes Spektrum und Kerninversion
+7;H1(p=2);6,1;78;bestätigt;Simultanes Spektrum und Kerninversion
+7;H1(p=2);7;7;bestätigt;Simultanes Spektrum
+7;H1(p=5);5,1,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+7;H1(p=5);5,2;3;bestätigt;Simultanes Spektrum
+7;H1(p=5);6,1;7;bestätigt;Simultanes Spektrum
+7;H1(p=5);7;1;bestätigt;Simultanes Spektrum
+7;H1(p=7);6,1;1;bestätigt;Simultanes Spektrum
+7;H1(p=7);7;1;bestätigt;Simultanes Spektrum
+7;H3(p=13);3,3;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+7;H3(p=13);4,1,1;4;bestätigt;Bewegter Normalteiler und markierter Normalisator
+7;H3(p=13);5,1;24;bestätigt;Bewegter Normalteiler und markierter Normalisator
+7;H3(p=13);6;9;bestätigt;Bewegter Normalteiler und markierter Normalisator
+7;H3(p=7);6;1;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;A;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;A;2,1,1,1,1,1,1;9;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,1,2,1,1,1;171;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,1,2,1,2;85;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,1,2,2,1;196;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,2,1,1,1,1;159;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,2,1,1,2;42;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,2,2,1,1;918;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,2,2,2;140;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,2,3,1;49;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,3,1,1,1;102;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,3,2,1;297;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;2,3,3;58;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,1,1,1,1,1;24;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,1,2,1,1;1236;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,1,2,2;1602;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,2,1,1,1;927;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,2,2,1;35239;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,2,3;82495;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,3,1,1;3680;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,3,2;132991;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,4,1;1261;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;3,5;4;bestätigt;Simultanes Spektrum und Kerninversion
+8;A;4,1,1,1,1;51;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;4,1,2,1;13724;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;4,2,1,1;8619;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;4,2,2;425412;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;4,3,1;69254;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;4,4;23361;bestätigt;Simultanes Spektrum und Kerninversion
+8;A;5,1,1,1;80;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;5,1,2;6597;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;5,2,1;8199;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;5,3;578478;bestätigt;Simultanes Spektrum und Kerninversion
+8;A;6,1,1;39;bestätigt;Affine Bahnen und Stabilisatoren
+8;A;6,2;566;bestätigt;Simultanes Spektrum und Kerninversion
+8;A;7,1;10;bestätigt;Simultanes Spektrum und Kerninversion
+8;A;8;1;bestätigt;Simultanes Spektrum
+8;B3;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B3;2,1,1,1,1,1,1;27;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,1,2,1,1,1;1065;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,1,2,1,2;452;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,1,2,2,1;1310;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,2,1,1,1,1;748;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,2,1,1,2;189;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,2,2,1,1;5286;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,2,2,2;699;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,2,3,1;204;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,3,1,1,1;522;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,3,2,1;1440;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;2,3,3;251;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,1,1,1,1,1;174;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,1,2,1,1;17757;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,1,2,2;34452;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,2,1,1,1;10777;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,2,2,1;735014;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,2,3;1358675;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,3,1,1;52601;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,3,2;1752900;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,4,1;17458;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;3,5;11;bestätigt;Simultanes Spektrum und Kerninversion
+8;B3;4,1,1,1,1;488;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;4,1,2,1;759494;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;4,2,1,1;409444;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;4,2,2;25800015;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;4,3,1;4163528;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;4,4;1683030;bestätigt;Simultanes Spektrum und Kerninversion
+8;B3;5,1,1,1;998;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;5,1,2;675502;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;5,2,1;589696;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;5,3;134939061;bestätigt;Simultanes Spektrum und Kerninversion
+8;B3;6,1,1;284;bestätigt;Affine Bahnen und Stabilisatoren
+8;B3;6,2;41602;bestätigt;Simultanes Spektrum und Kerninversion
+8;B3;7,1;33;bestätigt;Simultanes Spektrum und Kerninversion
+8;B3;8;1;bestätigt;Simultanes Spektrum
+8;B9;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B9;2,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,2,1,1,1,1;684;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,2,1,1,2;135;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,2,2,1,1;2297;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,2,2,2;489;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,2,3,1;156;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,3,1,1,1;597;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,3,2,1;1770;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;2,3,3;251;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,2,1,1,1;1665;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,2,2,1;21007;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,2,3;9472;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,3,1,1;7818;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,3,2;60641;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,4,1;3919;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;3,5;7;bestätigt;Simultanes Spektrum und Kerninversion
+8;B9;4,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;4,2,1,1;1958;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;4,2,2;46803;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;4,3,1;81079;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;4,4;3753;bestätigt;Simultanes Spektrum und Kerninversion
+8;B9;5,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;5,2,1;5554;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;5,3;1126;bestätigt;Simultanes Spektrum und Kerninversion
+8;B9;6,1,1;21;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B9;6,2;20;bestätigt;Simultanes Spektrum und Kerninversion
+8;B9;7,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+8;B27;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B27;2,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,2,1,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,2,2,1,1;335;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,2,2,2;168;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,2,3,1;105;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,3,1,1,1;39;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,3,2,1;398;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;2,3,3;42;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,2,1,1,1;201;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,2,2,1;2263;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,2,3;219;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,3,1,1;823;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,3,2;461;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;3,4,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;4,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;4,2,1,1;859;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;4,2,2;89;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;4,3,1;209;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;5,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;5,2,1;15;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B27;6,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B81;2,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,2,1,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,2,2,1,1;101;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,2,2,2;50;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,2,3,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,3,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;2,3,2,1;18;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;3,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;3,2,1,1,1;132;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;3,2,2,1;42;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;3,3,1,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;4,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;4,2,1,1;12;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B81;5,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B243;2,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;2,2,1,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;2,2,2,1,1;14;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;2,3,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;3,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;3,2,1,1,1;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B243;4,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B729;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B729;2,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B729;2,2,1,1,1,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B729;3,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B2187;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;B2187;2,1,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;B6561;1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;H1(p=1093);8;1;bestätigt;Simultanes Spektrum
+8;H1(p=11);6,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=11);7,1;3;bestätigt;Simultanes Spektrum
+8;H1(p=11);8;1;bestätigt;Simultanes Spektrum
+8;H1(p=13);3,3,2;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);4,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);4,3,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);4,4;8;bestätigt;Simultanes Spektrum
+8;H1(p=13);5,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);5,1,2;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);5,2,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);5,3;15;bestätigt;Simultanes Spektrum
+8;H1(p=13);6,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=13);6,2;18;bestätigt;Simultanes Spektrum
+8;H1(p=13);7,1;11;bestätigt;Simultanes Spektrum
+8;H1(p=13);8;4;bestätigt;Simultanes Spektrum
+8;H1(p=2);1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+8;H1(p=2);2,1,1,1,1,1,1;17;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,1,2,1,1,1;117;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,1,2,1,2;83;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,1,2,2,1;95;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,2,1,1,1,1;124;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,2,1,1,2;48;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,2,2,1,1;667;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,2,2,2;136;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,2,3,1;77;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,3,1,1,1;90;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,3,2,1;279;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);2,3,3;67;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,1,1,1,1,1;52;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,1,2,1,1;1047;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,1,2,2;299;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,2,1,1,1;1233;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,2,2,1;13961;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,2,3;65724;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,3,1,1;3675;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,3,2;138607;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,4,1;1856;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);3,5;15;bestätigt;Simultanes Spektrum und Kerninversion
+8;H1(p=2);4,1,1,1,1;187;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);4,1,2,1;5785;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);4,2,1,1;6935;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);4,2,2;156866;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);4,3,1;40389;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);4,4;5439;bestätigt;Simultanes Spektrum und Kerninversion
+8;H1(p=2);5,1,1,1;359;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);5,1,2;6584;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);5,2,1;16562;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);5,3;31492;bestätigt;Simultanes Spektrum und Kerninversion
+8;H1(p=2);6,1,1;399;bestätigt;Affine Bahnen und Stabilisatoren
+8;H1(p=2);6,2;2299;bestätigt;Simultanes Spektrum und Kerninversion
+8;H1(p=2);7,1;112;bestätigt;Simultanes Spektrum und Kerninversion
+8;H1(p=2);8;8;bestätigt;Simultanes Spektrum
+8;H1(p=41);8;1;bestätigt;Simultanes Spektrum
+8;H1(p=5);4,4;4;bestätigt;Simultanes Spektrum
+8;H1(p=5);5,1,1,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=5);5,2,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=5);5,3;1;bestätigt;Simultanes Spektrum
+8;H1(p=5);6,1,1;12;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+8;H1(p=5);6,2;20;bestätigt;Simultanes Spektrum
+8;H1(p=5);7,1;9;bestätigt;Simultanes Spektrum
+8;H1(p=5);8;2;bestätigt;Simultanes Spektrum
+8;H1(p=7);6,2;1;bestätigt;Simultanes Spektrum
+8;H1(p=7);7,1;3;bestätigt;Simultanes Spektrum
+8;H1(p=7);8;1;bestätigt;Simultanes Spektrum
+8;H3(p=13);3,3,1;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);4,1,1,1;4;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);4,3;9;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);5,1,1;64;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);5,2;81;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);6,1;86;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=13);7;15;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=7);6,1;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+8;H3(p=7);7;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;A;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;A;2,1,1,1,1,1,1,1;8;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,1,2,1,1,1,1;501;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,1,2,1,2,1;429;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,1,2,2,1,1;587;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,1,2,2,2;867;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,1,1,1,1,1;483;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,1,1,2,1;275;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,2,1,1,1;2588;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,2,1,2;2602;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,2,2,1;4391;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,2,3;37;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,3,1,1;724;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,2,3,2;126;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,1,1,1,1;247;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,1,1,2;231;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,2,1,1;2236;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,2,2;566;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,3,1;690;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;2,3,4;11;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,1,1,1,1,1,1;25;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,1,2,1,1,1;2128;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,1,2,1,2;3024;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,1,2,2,1;11875;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,1,1,1,1;1862;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,1,1,2;1404;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,2,1,1;98690;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,2,2;184403;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,3,1;1410630;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,2,4;350652;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,3,1,1,1;11773;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,3,1,2;5997;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,3,2,1;1167587;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,3,3;88225237;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,4,1,1;12670;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,4,2;380022;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,5,1;1605;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;3,6;1;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;4,1,1,1,1,1;50;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,1,2,1,1;17054;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,1,2,2;137716;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,2,1,1,1;10553;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,2,2,1;13223857;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,2,3;178329774;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,3,1,1;1487691;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,3,2;68652567;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,4,1;2007055;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;4,5;66667;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;5,1,1,1,1;79;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;5,1,2,1;338391;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;5,2,1,1;179627;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;5,2,2;584439916;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;5,3,1;100451014;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;5,4;3676421905;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;6,1,1,1;110;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;6,1,2;49815;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;6,2,1;63206;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;6,3;1220110640;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;7,1,1;47;bestätigt;Affine Bahnen und Stabilisatoren
+9;A;7,2;1713;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;8,1;12;bestätigt;Simultanes Spektrum und Kerninversion
+9;A;9;1;bestätigt;Simultanes Spektrum
+9;B3;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B3;2,1,1,1,1,1,1,1;30;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,1,2,1,1,1,1;2928;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,1,2,1,2,1;2904;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,1,2,2,1,1;4413;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,1,2,2,2;4929;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,1,1,1,1,1;2335;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,1,1,2,1;1348;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,2,1,1,1;16452;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,2,1,2;18775;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,2,2,1;29390;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,2,3;204;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,3,1,1;4487;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,2,3,2;653;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,1,1,1,1;1392;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,1,1,2;1539;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,2,1,1;14399;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,2,2;3309;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,3,1;3563;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;2,3,4;33;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,1,1,1,1,1,1;171;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,1,2,1,1,1;29860;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,1,2,1,2;42993;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,1,2,2,1;237296;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,1,1,1,1;20791;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,1,1,2;15813;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,2,1,1;1575658;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,2,2;4414268;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,3,1;35610260;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,2,4;7080153;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,3,1,1,1;182309;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,3,1,2;146766;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,3,2,1;28861150;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,3,3;1147744470;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,4,1,1;217515;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,4,2;5363290;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,5,1;29283;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;3,6;1;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;4,1,1,1,1,1;523;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,1,2,1,1;845846;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,1,2,2;9514896;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,2,1,1,1;452761;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,2,2,1;970992360;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,2,3;10202767104;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,3,1,1;108908668;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,3,2;4377407681;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,4,1;147874682;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;4,5;5022027;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;5,1,1,1,1;933;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;5,1,2,1;62678114;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;5,2,1,1;31615868;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;5,2,2;139567508980;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;5,3,1;23638772951;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;5,4;889251159237;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;6,1,1,1;1544;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;6,1,2;17847850;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;6,2,1;15497645;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;6,3;883704663958;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;7,1,1;364;bestätigt;Affine Bahnen und Stabilisatoren
+9;B3;7,2;361198;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;8,1;39;bestätigt;Simultanes Spektrum und Kerninversion
+9;B3;9;1;bestätigt;Simultanes Spektrum
+9;B9;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B9;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,1,1,1,1,1;3480;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,1,1,2,1;1962;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,2,1,1,1;8753;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,2,1,2;8586;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,2,2,1;13824;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,2,3;138;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,3,1,1;3424;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,2,3,2;500;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,1,1,1,1;2148;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,1,1,2;2268;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,2,1,1;16233;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,2,2;4302;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,3,1;5036;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;2,3,4;33;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,1,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,2,1,1,1,1;9624;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,2,1,1,2;16236;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,2,2,1,1;125218;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,2,2,2;91377;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,2,3,1;141925;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,3,1,1,1;38512;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,3,2,1;1064513;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,3,3;1742462;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,4,1,1;49060;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,4,2;1881195;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,5,1;10840;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;3,6;1;bestätigt;Simultanes Spektrum und Kerninversion
+9;B9;4,1,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,2,1,1,1;5743;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,2,2,1;1262027;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,2,3;14306604;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,3,1,1;297300;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,3,2;17247177;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,4,1;2413029;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;4,5;24620;bestätigt;Simultanes Spektrum und Kerninversion
+9;B9;5,1,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;5,2,1,1;7558;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;5,2,2;1203664;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;5,3,1;130900032;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;5,4;5080272;bestätigt;Simultanes Spektrum und Kerninversion
+9;B9;6,1,1,1;21;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;6,2,1;45682;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;6,3;8154;bestätigt;Simultanes Spektrum und Kerninversion
+9;B9;7,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B9;7,2;23;bestätigt;Simultanes Spektrum und Kerninversion
+9;B9;8,1;1;bestätigt;Simultanes Spektrum und Kerninversion
+9;B27;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B27;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,1,1,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,2,1,1,1;986;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,2,1,2;135;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,2,2,1;972;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,3,1,1;1516;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,2,3,2;419;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,3,1,1,1,1;39;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,3,2,1,1;1422;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,3,2,2;1188;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,3,3,1;1433;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;2,3,4;18;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,1,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,2,1,1,1,1;201;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,2,2,1,1;4194;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,2,2,2;13191;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,2,3,1;15268;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,3,1,1,1;1979;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,3,2,1;62061;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,3,3;7795;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,4,1,1;2623;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,4,2;1707;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;3,5,1;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,1,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,2,1,1,1;1054;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,2,2,1;44444;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,2,3;3878;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,3,1,1;76143;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,3,2;5599;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;4,4,1;3753;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;5,1,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;5,2,1,1;5441;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;5,2,2;140;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;5,3,1;1126;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;6,1,1,1;21;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;6,2,1;20;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B27;7,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B81;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,2,1,1,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,2,2,1,1,1;149;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,2,2,2,1;453;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,2,3,1,1;61;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,2,3,2;44;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,3,1,1,1,1;39;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,3,2,1,1;344;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,3,2,2;81;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;2,3,3,1;42;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,1,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,2,1,1,1,1;201;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,2,2,1,1;2127;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,2,2,2;172;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,2,3,1;219;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,3,1,1,1;823;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,3,2,1;461;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;3,4,1,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;4,1,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;4,2,1,1,1;859;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;4,2,2,1;89;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;4,3,1,1;209;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;5,1,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;5,2,1,1;15;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B81;6,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B243;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,2,1,1,1,1,1;36;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,2,2,1,1,1;101;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,2,2,2,1;50;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,2,3,1,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,3,1,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;2,3,2,1,1;18;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;3,1,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;3,2,1,1,1,1;132;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;3,2,2,1,1;42;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;3,3,1,1,1;29;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;4,1,1,1,1,1;13;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;4,2,1,1,1;12;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B243;5,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B729;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;2,2,1,1,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;2,2,2,1,1,1;14;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;2,3,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;3,1,1,1,1,1,1;8;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;3,2,1,1,1,1;7;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B729;4,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B2187;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B2187;2,1,1,1,1,1,1,1;5;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B2187;2,2,1,1,1,1,1;4;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B2187;3,1,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B6561;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;B6561;2,1,1,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;B19683;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;H1(p=1093);8,1;1;bestätigt;Simultanes Spektrum
+9;H1(p=1093);9;1;bestätigt;Simultanes Spektrum
+9;H1(p=11);6,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=11);7,1,1;6;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=11);7,2;3;bestätigt;Simultanes Spektrum
+9;H1(p=11);8,1;4;bestätigt;Simultanes Spektrum
+9;H1(p=11);9;1;bestätigt;Simultanes Spektrum
+9;H1(p=13);3,3,3;3;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);3,6;1;bestätigt;Simultanes Spektrum
+9;H1(p=13);4,1,1,1,1,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);4,3,2;3;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);4,4,1;12;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,1,1,1,1;9;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,1,2,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,2,1,1;35;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,2,2;21;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,3,1;19;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);5,4;105;bestätigt;Simultanes Spektrum
+9;H1(p=13);6,1,1,1;24;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);6,1,2;100;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);6,2,1;153;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);6,3;76;bestätigt;Simultanes Spektrum
+9;H1(p=13);7,1,1;26;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=13);7,2;64;bestätigt;Simultanes Spektrum
+9;H1(p=13);8,1;20;bestätigt;Simultanes Spektrum
+9;H1(p=13);9;9;bestätigt;Simultanes Spektrum
+9;H1(p=2);1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklisch
+9;H1(p=2);2,1,1,1,1,1,1,1;12;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,1,2,1,1,1,1;390;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,1,2,1,2,1;192;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,1,2,2,1,1;97;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,1,2,2,2;591;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,1,1,1,1,1;151;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,1,1,2,1;115;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,2,1,1,1;1074;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,2,1,2;675;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,2,2,1;1813;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,2,3;29;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,3,1,1;452;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,2,3,2;132;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,1,1,1,1;125;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,1,1,2;84;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,2,1,1;1041;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,2,2;306;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,3,1;585;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);2,3,4;19;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,1,1,1,1,1,1;66;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,1,2,1,1,1;1419;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,1,2,1,2;1353;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,1,2,2,1;2060;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,1,1,1,1;1548;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,1,1,2;795;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,2,1,1;59342;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,2,2;18711;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,3,1;92361;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,2,4;164022;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,3,1,1,1;7822;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,3,1,2;924;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,3,2,1;110217;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,3,3;88288182;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,4,1,1;8218;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,4,2;363818;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,5,1;1369;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);3,6;3;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);4,1,1,1,1,1;158;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,1,2,1,1;8750;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,1,2,2;10323;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,2,1,1,1;9503;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,2,2,1;779884;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,2,3;61599715;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,3,1,1;172857;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,3,2;24615354;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,4,1;307908;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);4,5;8813;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);5,1,1,1,1;402;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);5,1,2,1;55514;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);5,2,1,1;53102;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);5,2,2;5105059;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);5,3,1;2426680;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);5,4;1969354;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);6,1,1,1;684;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);6,1,2;35928;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);6,2,1;94107;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);6,3;2108197;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);7,1,1;620;bestätigt;Affine Bahnen und Stabilisatoren
+9;H1(p=2);7,2;6639;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);8,1;156;bestätigt;Simultanes Spektrum und Kerninversion
+9;H1(p=2);9;9;bestätigt;Simultanes Spektrum
+9;H1(p=41);8,1;1;bestätigt;Simultanes Spektrum
+9;H1(p=41);9;1;bestätigt;Simultanes Spektrum
+9;H1(p=5);4,4,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);4,5;8;bestätigt;Simultanes Spektrum
+9;H1(p=5);5,1,1,1,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);5,2,1,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);5,3,1;1;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);5,4;73;bestätigt;Simultanes Spektrum
+9;H1(p=5);6,1,1,1;16;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);6,1,2;41;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);6,2,1;70;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);6,3;20;bestätigt;Simultanes Spektrum
+9;H1(p=5);7,1,1;26;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=5);7,2;85;bestätigt;Simultanes Spektrum
+9;H1(p=5);8,1;15;bestätigt;Simultanes Spektrum
+9;H1(p=5);9;2;bestätigt;Simultanes Spektrum
+9;H1(p=7);6,3;1;bestätigt;Simultanes Spektrum
+9;H1(p=7);7,1,1;2;bestätigt;Graduierte Präsentation mit Ziffern und affinen Bahnen
+9;H1(p=7);7,2;4;bestätigt;Simultanes Spektrum
+9;H1(p=7);8,1;7;bestätigt;Simultanes Spektrum
+9;H1(p=7);9;1;bestätigt;Simultanes Spektrum
+9;H1(p=757);9;1;bestätigt;Simultanes Spektrum
+9;H3(p=13);3,3,2;2;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);4,1,1,1,1;4;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);4,3,1;9;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);4,4;17;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);5,1,1,1;117;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);5,1,2;520;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);5,2,1;598;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);5,3;124;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);6,1,1;444;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=13);6,2;1451;bestätigt;Bewegter Normalteiler und markierter Normalisator mit kontrolliertem Bildrang
+9;H3(p=13);7,1;307;bestätigt;Bewegter Normalteiler und markierter Normalisator mit kontrolliertem Bildrang
+9;H3(p=13);8;24;bestätigt;Bewegter Normalteiler und markierter Normalisator
+9;H3(p=7);6,2;2;bestätigt;Bewegter Normalteiler und markierter Normalisator mit kontrolliertem Bildrang
+9;H3(p=7);7,1;13;bestätigt;Bewegter Normalteiler und markierter Normalisator mit kontrolliertem Bildrang
+9;H3(p=7);8;4;bestätigt;Bewegter Normalteiler und markierter Normalisator

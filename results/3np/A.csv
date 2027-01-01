@@ -1,0 +1,934 @@
+n;Teil;Profil;Anzahl;Status;Weg
+0;A;;1;bestätigt;Formen
+1;A;1;1;bestätigt;Formen
+1;B3;1;1;bestätigt;Formen
+1;H1(p=2);1;1;bestätigt;Formen
+2;A;1,1;1;bestätigt;Formen
+2;A;2;1;bestätigt;Formen
+2;B3;1,1;1;bestätigt;Formen
+2;B3;2;1;bestätigt;Formen
+2;B9;1,1;1;bestätigt;Formen
+2;H1(p=2);1,1;1;bestätigt;Formen
+2;H1(p=2);2;2;bestätigt;Formen
+3;A;1,1,1;1;bestätigt;PC-Ziele
+3;A;2,1;3;bestätigt;Formen
+3;A;3;1;bestätigt;Formen
+3;B3;1,1,1;1;bestätigt;PC-Ziele
+3;B3;2,1;6;bestätigt;Formen
+3;B3;3;1;bestätigt;Formen
+3;B9;1,1,1;1;bestätigt;PC-Ziele
+3;B9;2,1;1;bestätigt;Formen
+3;B27;1,1,1;1;bestätigt;PC-Ziele
+3;H1(p=2);1,1,1;1;bestätigt;Schichtaktion
+3;H1(p=2);2,1;6;bestätigt;Formen
+3;H1(p=2);3;3;bestätigt;Formen
+3;H1(p=13);3;1;bestätigt;Formen
+4;A;1,1,1,1;1;bestätigt;PC-Ziele
+4;A;2,1,1;6;bestätigt;PC-Ziele
+4;A;2,2;3;bestätigt;PC-Ziele
+4;A;3,1;4;bestätigt;Formen
+4;A;4;1;bestätigt;Formen
+4;B3;1,1,1,1;1;bestätigt;PC-Ziele
+4;B3;2,1,1;15;bestätigt;PC-Ziele
+4;B3;2,2;6;bestätigt;PC-Ziele
+4;B3;3,1;11;bestätigt;Formen
+4;B3;4;1;bestätigt;Formen
+4;B9;1,1,1,1;1;bestätigt;PC-Ziele
+4;B9;2,1,1;5;bestätigt;PC-Ziele
+4;B9;2,2;4;bestätigt;PC-Ziele
+4;B9;3,1;1;bestätigt;Formen
+4;B27;1,1,1,1;1;bestätigt;PC-Ziele
+4;B27;2,1,1;1;bestätigt;PC-Ziele
+4;B81;1,1,1,1;1;bestätigt;PC-Ziele
+4;H1(p=2);1,1,1,1;1;bestätigt;Schichtaktion
+4;H1(p=2);2,1,1;14;bestätigt;Schichtaktion
+4;H1(p=2);2,2;6;bestätigt;Schichtaktion
+4;H1(p=2);3,1;15;bestätigt;Formen
+4;H1(p=2);4;4;bestätigt;Formen
+4;H1(p=5);4;1;bestätigt;Formen
+4;H1(p=13);4;1;bestätigt;Formen
+4;H3(p=13);3;1;bestätigt;Index und Moduln
+5;A;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;A;2,1,1,1;8;bestätigt;PC-Ziele
+5;A;2,1,2;7;bestätigt;PC-Ziele
+5;A;2,2,1;13;bestätigt;PC-Ziele
+5;A;2,3;1;bestätigt;PC-Ziele
+5;A;3,1,1;13;bestätigt;PC-Ziele
+5;A;3,2;17;bestätigt;PC-Ziele
+5;A;4,1;6;bestätigt;Formen
+5;A;5;1;bestätigt;Formen
+5;B3;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;B3;2,1,1,1;30;bestätigt;PC-Ziele
+5;B3;2,1,2;18;bestätigt;PC-Ziele
+5;B3;2,2,1;36;bestätigt;PC-Ziele
+5;B3;2,3;1;bestätigt;PC-Ziele
+5;B3;3,1,1;58;bestätigt;PC-Ziele
+5;B3;3,2;80;bestätigt;PC-Ziele
+5;B3;4,1;17;bestätigt;Formen
+5;B3;5;1;bestätigt;Formen
+5;B9;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;B9;2,1,1,1;5;bestätigt;PC-Ziele
+5;B9;2,2,1;29;bestätigt;PC-Ziele
+5;B9;2,3;1;bestätigt;PC-Ziele
+5;B9;3,1,1;8;bestätigt;PC-Ziele
+5;B9;3,2;7;bestätigt;PC-Ziele
+5;B9;4,1;1;bestätigt;Formen
+5;B27;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;B27;2,1,1,1;5;bestätigt;PC-Ziele
+5;B27;2,2,1;4;bestätigt;PC-Ziele
+5;B27;3,1,1;1;bestätigt;PC-Ziele
+5;B81;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;B81;2,1,1,1;1;bestätigt;PC-Ziele
+5;B243;1,1,1,1,1;1;bestätigt;PC-Ziele
+5;H1(p=2);1,1,1,1,1;1;bestätigt;Schichtaktion
+5;H1(p=2);2,1,1,1;12;bestätigt;Schichtaktion
+5;H1(p=2);2,1,2;16;bestätigt;Schichtaktion
+5;H1(p=2);2,2,1;29;bestätigt;Schichtaktion
+5;H1(p=2);2,3;2;bestätigt;Schichtaktion
+5;H1(p=2);3,1,1;48;bestätigt;Schichtaktion
+5;H1(p=2);3,2;51;bestätigt;Schichtaktion
+5;H1(p=2);4,1;30;bestätigt;Formen
+5;H1(p=2);5;5;bestätigt;Formen
+5;H1(p=5);4,1;1;bestätigt;Formen
+5;H1(p=5);5;1;bestätigt;Formen
+5;H1(p=11);5;1;bestätigt;Formen
+5;H1(p=13);4,1;1;bestätigt;Formen
+5;H1(p=13);5;1;bestätigt;Formen
+5;H3(p=13);4;2;bestätigt;Index und Moduln
+6;A;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;A;2,1,1,1,1;9;bestätigt;PC-Ziele
+6;A;2,1,2,1;24;bestätigt;PC-Ziele
+6;A;2,2,1,1;35;bestätigt;PC-Ziele
+6;A;2,2,2;21;bestätigt;PC-Ziele
+6;A;2,3,1;11;bestätigt;PC-Ziele
+6;A;3,1,1,1;24;bestätigt;PC-Ziele
+6;A;3,1,2;100;bestätigt;PC-Ziele
+6;A;3,2,1;153;bestätigt;PC-Ziele
+6;A;3,3;36;bestätigt;PC-Ziele
+6;A;4,1,1;22;bestätigt;PC-Ziele
+6;A;4,2;60;bestätigt;PC-Ziele
+6;A;5,1;7;bestätigt;Formen
+6;A;6;1;bestätigt;Formen
+6;B3;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;B3;2,1,1,1,1;27;bestätigt;PC-Ziele
+6;B3;2,1,2,1;114;bestätigt;PC-Ziele
+6;B3;2,2,1,1;120;bestätigt;PC-Ziele
+6;B3;2,2,2;54;bestätigt;PC-Ziele
+6;B3;2,3,1;33;bestätigt;PC-Ziele
+6;B3;3,1,1,1;174;bestätigt;PC-Ziele
+6;B3;3,1,2;919;bestätigt;PC-Ziele
+6;B3;3,2,1;1121;bestätigt;PC-Ziele
+6;B3;3,3;187;bestätigt;PC-Ziele
+6;B3;4,1,1;127;bestätigt;PC-Ziele
+6;B3;4,2;629;bestätigt;PC-Ziele
+6;B3;5,1;22;bestätigt;Formen
+6;B3;6;1;bestätigt;Formen
+6;B9;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;B9;2,1,1,1,1;5;bestätigt;PC-Ziele
+6;B9;2,2,1,1;87;bestätigt;PC-Ziele
+6;B9;2,2,2;44;bestätigt;PC-Ziele
+6;B9;2,3,1;33;bestätigt;PC-Ziele
+6;B9;3,1,1,1;8;bestätigt;PC-Ziele
+6;B9;3,2,1;162;bestätigt;PC-Ziele
+6;B9;3,3;29;bestätigt;PC-Ziele
+6;B9;4,1,1;13;bestätigt;PC-Ziele
+6;B9;4,2;12;bestätigt;PC-Ziele
+6;B9;5,1;1;bestätigt;Formen
+6;B27;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;B27;2,1,1,1,1;5;bestätigt;PC-Ziele
+6;B27;2,2,1,1;24;bestätigt;PC-Ziele
+6;B27;2,2,2;14;bestätigt;PC-Ziele
+6;B27;2,3,1;1;bestätigt;PC-Ziele
+6;B27;3,1,1,1;8;bestätigt;PC-Ziele
+6;B27;3,2,1;7;bestätigt;PC-Ziele
+6;B27;4,1,1;1;bestätigt;PC-Ziele
+6;B81;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;B81;2,1,1,1,1;5;bestätigt;PC-Ziele
+6;B81;2,2,1,1;4;bestätigt;PC-Ziele
+6;B81;3,1,1,1;1;bestätigt;PC-Ziele
+6;B243;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;B243;2,1,1,1,1;1;bestätigt;PC-Ziele
+6;B729;1,1,1,1,1,1;1;bestätigt;PC-Ziele
+6;H1(p=2);1,1,1,1,1,1;1;bestätigt;Schichtaktion
+6;H1(p=2);2,1,1,1,1;17;bestätigt;Schichtaktion
+6;H1(p=2);2,1,2,1;33;bestätigt;Schichtaktion
+6;H1(p=2);2,2,1,1;48;bestätigt;Schichtaktion
+6;H1(p=2);2,2,2;48;bestätigt;Schichtaktion
+6;H1(p=2);2,3,1;19;bestätigt;Schichtaktion
+6;H1(p=2);3,1,1,1;52;bestätigt;Schichtaktion
+6;H1(p=2);3,1,2;170;bestätigt;Schichtaktion
+6;H1(p=2);3,2,1;419;bestätigt;Schichtaktion
+6;H1(p=2);3,3;86;bestätigt;Schichtaktion
+6;H1(p=2);4,1,1;120;bestätigt;Schichtaktion
+6;H1(p=2);4,2;225;bestätigt;Schichtaktion
+6;H1(p=2);5,1;50;bestätigt;Formen
+6;H1(p=2);6;6;bestätigt;Formen
+6;H1(p=5);4,2;1;bestätigt;Schichtaktion
+6;H1(p=5);5,1;3;bestätigt;Formen
+6;H1(p=5);6;1;bestätigt;Formen
+6;H1(p=7);6;1;bestätigt;Formen
+6;H1(p=11);6;1;bestätigt;Formen
+6;H1(p=13);3,3;2;bestätigt;Schichtaktion
+6;H1(p=13);4,1,1;1;bestätigt;Schichtaktion
+6;H1(p=13);5,1;3;bestätigt;Formen
+6;H1(p=13);6;4;bestätigt;Formen
+6;H3(p=13);4,1;4;bestätigt;Index und Moduln
+6;H3(p=13);5;4;bestätigt;Index und Moduln
+7;A;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;A;2,1,1,1,1,1;8;bestätigt;PC-Ziele
+7;A;2,1,2,1,1;88;bestätigt;PC-Ziele
+7;A;2,1,2,2;15;bestätigt;PC-Ziele
+7;A;2,2,1,1,1;72;bestätigt;PC-Ziele
+7;A;2,2,2,1;116;bestätigt;PC-Ziele
+7;A;2,2,3;4;bestätigt;PC-Ziele
+7;A;2,3,1,1;29;bestätigt;PC-Ziele
+7;A;2,3,2;58;bestätigt;PC-Ziele
+7;A;3,1,1,1,1;25;bestätigt;PC-Ziele
+7;A;3,1,2,1;621;bestätigt;PC-Ziele
+7;A;3,2,1,1;544;bestätigt;PC-Ziele
+7;A;3,2,2;3661;bestätigt;PC-Ziele
+7;A;3,3,1;606;bestätigt;PC-Ziele
+7;A;3,4;17;bestätigt;PC-Ziele
+7;A;4,1,1,1;50;bestätigt;PC-Ziele
+7;A;4,1,2;730;bestätigt;PC-Ziele
+7;A;4,2,1;1086;bestätigt;PC-Ziele
+7;A;4,3;1361;bestätigt;PC-Ziele
+7;A;5,1,1;30;bestätigt;PC-Ziele
+7;A;5,2;178;bestätigt;PC-Ziele
+7;A;6,1;9;bestätigt;Formen
+7;A;7;1;bestätigt;Formen
+7;B3;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B3;2,1,1,1,1,1;30;bestätigt;PC-Ziele
+7;B3;2,1,2,1,1;470;bestätigt;PC-Ziele
+7;B3;2,1,2,2;90;bestätigt;PC-Ziele
+7;B3;2,2,1,1,1;288;bestätigt;PC-Ziele
+7;B3;2,2,2,1;447;bestätigt;PC-Ziele
+7;B3;2,2,3;10;bestätigt;PC-Ziele
+7;B3;2,3,1,1;108;bestätigt;PC-Ziele
+7;B3;2,3,2;251;bestätigt;PC-Ziele
+7;B3;3,1,1,1,1;171;bestätigt;PC-Ziele
+7;B3;3,1,2,1;9396;bestätigt;PC-Ziele
+7;B3;3,2,1,1;6780;bestätigt;PC-Ziele
+7;B3;3,2,2;47433;bestätigt;PC-Ziele
+7;B3;3,3,1;5668;bestätigt;PC-Ziele
+7;B3;3,4;80;bestätigt;PC-Ziele
+7;B3;4,1,1,1;523;bestätigt;PC-Ziele
+7;B3;4,1,2;24680;bestätigt;PC-Ziele
+7;B3;4,2,1;23669;bestätigt;PC-Ziele
+7;B3;4,3;66387;bestätigt;PC-Ziele
+7;B3;5,1,1;206;bestätigt;PC-Ziele
+7;B3;5,2;4866;bestätigt;PC-Ziele
+7;B3;6,1;28;bestätigt;Formen
+7;B3;7;1;bestätigt;Formen
+7;B9;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B9;2,1,1,1,1,1;5;bestätigt;PC-Ziele
+7;B9;2,2,1,1,1;213;bestätigt;PC-Ziele
+7;B9;2,2,2,1;335;bestätigt;PC-Ziele
+7;B9;2,2,3;9;bestätigt;PC-Ziele
+7;B9;2,3,1,1;123;bestätigt;PC-Ziele
+7;B9;2,3,2;251;bestätigt;PC-Ziele
+7;B9;3,1,1,1,1;8;bestätigt;PC-Ziele
+7;B9;3,2,1,1;498;bestätigt;PC-Ziele
+7;B9;3,2,2;2104;bestätigt;PC-Ziele
+7;B9;3,3,1;1155;bestätigt;PC-Ziele
+7;B9;3,4;29;bestätigt;PC-Ziele
+7;B9;4,1,1,1;13;bestätigt;PC-Ziele
+7;B9;4,2,1;924;bestätigt;PC-Ziele
+7;B9;4,3;209;bestätigt;PC-Ziele
+7;B9;5,1,1;16;bestätigt;PC-Ziele
+7;B9;5,2;15;bestätigt;PC-Ziele
+7;B9;6,1;1;bestätigt;Formen
+7;B27;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B27;2,1,1,1,1,1;5;bestätigt;PC-Ziele
+7;B27;2,2,1,1,1;36;bestätigt;PC-Ziele
+7;B27;2,2,2,1;124;bestätigt;PC-Ziele
+7;B27;2,2,3;4;bestätigt;PC-Ziele
+7;B27;2,3,1,1;24;bestätigt;PC-Ziele
+7;B27;2,3,2;18;bestätigt;PC-Ziele
+7;B27;3,1,1,1,1;8;bestätigt;PC-Ziele
+7;B27;3,2,1,1;132;bestätigt;PC-Ziele
+7;B27;3,2,2;42;bestätigt;PC-Ziele
+7;B27;3,3,1;29;bestätigt;PC-Ziele
+7;B27;4,1,1,1;13;bestätigt;PC-Ziele
+7;B27;4,2,1;12;bestätigt;PC-Ziele
+7;B27;5,1,1;1;bestätigt;PC-Ziele
+7;B81;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B81;2,1,1,1,1,1;5;bestätigt;PC-Ziele
+7;B81;2,2,1,1,1;24;bestätigt;PC-Ziele
+7;B81;2,2,2,1;14;bestätigt;PC-Ziele
+7;B81;2,3,1,1;1;bestätigt;PC-Ziele
+7;B81;3,1,1,1,1;8;bestätigt;PC-Ziele
+7;B81;3,2,1,1;7;bestätigt;PC-Ziele
+7;B81;4,1,1,1;1;bestätigt;PC-Ziele
+7;B243;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B243;2,1,1,1,1,1;5;bestätigt;PC-Ziele
+7;B243;2,2,1,1,1;4;bestätigt;PC-Ziele
+7;B243;3,1,1,1,1;1;bestätigt;PC-Ziele
+7;B729;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B729;2,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;B2187;1,1,1,1,1,1,1;1;bestätigt;PC-Ziele
+7;H1(p=2);1,1,1,1,1,1,1;1;bestätigt;Schichtaktion
+7;H1(p=2);2,1,1,1,1,1;12;bestätigt;Schichtaktion
+7;H1(p=2);2,1,2,1,1;98;bestätigt;Schichtaktion
+7;H1(p=2);2,1,2,2;11;bestätigt;Schichtaktion
+7;H1(p=2);2,2,1,1,1;85;bestätigt;Schichtaktion
+7;H1(p=2);2,2,2,1;172;bestätigt;Schichtaktion
+7;H1(p=2);2,2,3;10;bestätigt;Schichtaktion
+7;H1(p=2);2,3,1,1;37;bestätigt;Schichtaktion
+7;H1(p=2);2,3,2;67;bestätigt;Schichtaktion
+7;H1(p=2);3,1,1,1,1;66;bestätigt;Schichtaktion
+7;H1(p=2);3,1,2,1;519;bestätigt;Schichtaktion
+7;H1(p=2);3,2,1,1;713;bestätigt;Schichtaktion
+7;H1(p=2);3,2,2;4899;bestätigt;Schichtaktion
+7;H1(p=2);3,3,1;1314;bestätigt;Schichtaktion
+7;H1(p=2);3,4;51;bestätigt;Schichtaktion
+7;H1(p=2);4,1,1,1;158;bestätigt;Schichtaktion
+7;H1(p=2);4,1,2;1031;bestätigt;Schichtaktion
+7;H1(p=2);4,2,1;2890;bestätigt;Schichtaktion
+7;H1(p=2);4,3;1525;bestätigt;Schichtaktion
+7;H1(p=2);5,1,1;232;bestätigt;Schichtaktion
+7;H1(p=2);5,2;751;bestätigt;Schichtaktion
+7;H1(p=2);6,1;78;bestätigt;Formen
+7;H1(p=2);7;7;bestätigt;Formen
+7;H1(p=5);5,1,1;2;bestätigt;Schichtaktion
+7;H1(p=5);5,2;3;bestätigt;Schichtaktion
+7;H1(p=5);6,1;7;bestätigt;Formen
+7;H1(p=5);7;1;bestätigt;Formen
+7;H1(p=7);6,1;1;bestätigt;Formen
+7;H1(p=7);7;1;bestätigt;Formen
+7;H3(p=7);6;1;bestätigt;Index und Moduln
+7;H1(p=11);6,1;1;bestätigt;Formen
+7;H1(p=11);7;1;bestätigt;Formen
+7;H1(p=13);3,3,1;2;bestätigt;Schichtaktion
+7;H1(p=13);4,1,1,1;1;bestätigt;Schichtaktion
+7;H1(p=13);4,3;8;bestätigt;Schichtaktion
+7;H1(p=13);5,1,1;6;bestätigt;Schichtaktion
+7;H1(p=13);5,2;3;bestätigt;Schichtaktion
+7;H1(p=13);6,1;5;bestätigt;Formen
+7;H1(p=13);7;4;bestätigt;Formen
+7;H3(p=13);3,3;2;bestätigt;Index und Moduln
+7;H3(p=13);4,1,1;4;bestätigt;Index und Moduln
+7;H3(p=13);5,1;24;bestätigt;Index und Moduln
+7;H3(p=13);6;9;bestätigt;Index und Moduln
+7;H1(p=1093);7;1;bestätigt;Formen
+8;A;1,1,1,1,1,1,1,1;1;bestätigt;Affine Bahnsumme
+8;A;2,1,1,1,1,1,1;9;bestätigt;Affine Bahnsumme
+8;A;2,1,2,1,1,1;171;bestätigt;Affine Bahnsumme
+8;A;2,1,2,1,2;85;bestätigt;Affine Bahnsumme
+8;A;2,1,2,2,1;196;bestätigt;Affine Bahnsumme
+8;A;2,2,1,1,1,1;159;bestätigt;Affine Bahnsumme
+8;A;2,2,1,1,2;42;bestätigt;Affine Bahnsumme
+8;A;2,2,2,1,1;918;bestätigt;Affine Bahnsumme
+8;A;2,2,2,2;140;bestätigt;Affine Bahnsumme
+8;A;2,2,3,1;49;bestätigt;Affine Bahnsumme
+8;A;2,3,1,1,1;102;bestätigt;Affine Bahnsumme
+8;A;2,3,2,1;297;bestätigt;Affine Bahnsumme
+8;A;2,3,3;58;bestätigt;Affine Bahnsumme
+8;A;3,1,1,1,1,1;24;bestätigt;Affine Bahnsumme
+8;A;3,1,2,1,1;1236;bestätigt;Affine Bahnsumme
+8;A;3,1,2,2;1602;bestätigt;Affine Bahnsumme
+8;A;3,2,1,1,1;927;bestätigt;Affine Bahnsumme
+8;A;3,2,2,1;35239;bestätigt;Affine Bahnsumme
+8;A;3,2,3;82495;bestätigt;Affine Bahnsumme
+8;A;3,3,1,1;3680;bestätigt;Affine Bahnsumme
+8;A;3,3,2;132991;bestätigt;Affine Bahnsumme
+8;A;3,4,1;1261;bestätigt;Affine Bahnsumme
+8;A;3,5;4;bestätigt;Lineare Klassen und Unterräume
+8;A;4,1,1,1,1;51;bestätigt;Affine Bahnsumme
+8;A;4,1,2,1;13724;bestätigt;Affine Bahnsumme
+8;A;4,2,1,1;8619;bestätigt;Affine Bahnsumme
+8;A;4,2,2;425412;bestätigt;Affine Bahnsumme
+8;A;4,3,1;69254;bestätigt;Affine Bahnsumme
+8;A;4,4;23361;bestätigt;Lineare Klassen und Unterräume
+8;A;5,1,1,1;80;bestätigt;Affine Bahnsumme
+8;A;5,1,2;6597;bestätigt;Affine Bahnsumme
+8;A;5,2,1;8199;bestätigt;Affine Bahnsumme
+8;A;5,3;578478;bestätigt;Lineare Klassen und Unterräume
+8;A;6,1,1;39;bestätigt;Affine Bahnsumme
+8;A;6,2;566;bestätigt;Lineare Klassen und Unterräume
+8;A;7,1;10;bestätigt;Lineare Klassen und Unterräume
+8;A;8;1;bestätigt;Elementare Moduln
+8;B3;1,1,1,1,1,1,1,1;1;bestätigt;Affine Bahnsumme
+8;B3;2,1,1,1,1,1,1;27;bestätigt;Affine Bahnsumme
+8;B3;2,1,2,1,1,1;1065;bestätigt;Affine Bahnsumme
+8;B3;2,1,2,1,2;452;bestätigt;Affine Bahnsumme
+8;B3;2,1,2,2,1;1310;bestätigt;Affine Bahnsumme
+8;B3;2,2,1,1,1,1;748;bestätigt;Affine Bahnsumme
+8;B3;2,2,1,1,2;189;bestätigt;Affine Bahnsumme
+8;B3;2,2,2,1,1;5286;bestätigt;Affine Bahnsumme
+8;B3;2,2,2,2;699;bestätigt;Affine Bahnsumme
+8;B3;2,2,3,1;204;bestätigt;Affine Bahnsumme
+8;B3;2,3,1,1,1;522;bestätigt;Affine Bahnsumme
+8;B3;2,3,2,1;1440;bestätigt;Affine Bahnsumme
+8;B3;2,3,3;251;bestätigt;Affine Bahnsumme
+8;B3;3,1,1,1,1,1;174;bestätigt;Affine Bahnsumme
+8;B3;3,1,2,1,1;17757;bestätigt;Affine Bahnsumme
+8;B3;3,1,2,2;34452;bestätigt;Affine Bahnsumme
+8;B3;3,2,1,1,1;10777;bestätigt;Affine Bahnsumme
+8;B3;3,2,2,1;735014;bestätigt;Affine Bahnsumme
+8;B3;3,2,3;1358675;bestätigt;Affine Bahnsumme
+8;B3;3,3,1,1;52601;bestätigt;Affine Bahnsumme
+8;B3;3,3,2;1752900;bestätigt;Affine Bahnsumme
+8;B3;3,4,1;17458;bestätigt;Affine Bahnsumme
+8;B3;3,5;11;bestätigt;Lineare Klassen und Unterräume
+8;B3;4,1,1,1,1;488;bestätigt;Affine Bahnsumme
+8;B3;4,1,2,1;759494;bestätigt;Affine Bahnsumme
+8;B3;4,2,1,1;409444;bestätigt;Affine Bahnsumme
+8;B3;4,2,2;25800015;bestätigt;Affine Bahnsumme
+8;B3;4,3,1;4163528;bestätigt;Affine Bahnsumme
+8;B3;4,4;1683030;bestätigt;Lineare Klassen und Unterräume
+8;B3;5,1,1,1;998;bestätigt;Affine Bahnsumme
+8;B3;5,1,2;675502;bestätigt;Affine Bahnsumme
+8;B3;5,2,1;589696;bestätigt;Affine Bahnsumme
+8;B3;5,3;134939061;bestätigt;Lineare Klassen und Unterräume
+8;B3;6,1,1;284;bestätigt;Affine Bahnsumme
+8;B3;6,2;41602;bestätigt;Lineare Klassen und Unterräume
+8;B3;7,1;33;bestätigt;Lineare Klassen und Unterräume
+8;B3;8;1;bestätigt;Elementare Moduln
+8;B9;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B9;2,1,1,1,1,1,1;5;bestätigt;Markierte Nachkommen
+8;B9;2,2,1,1,1,1;684;bestätigt;Markierte Nachkommen
+8;B9;2,2,1,1,2;135;bestätigt;Markierte Nachkommen
+8;B9;2,2,2,1,1;2297;bestätigt;Markierte Nachkommen
+8;B9;2,2,2,2;489;bestätigt;Markierte Nachkommen
+8;B9;2,2,3,1;156;bestätigt;Markierte Nachkommen
+8;B9;2,3,1,1,1;597;bestätigt;Markierte Nachkommen
+8;B9;2,3,2,1;1770;bestätigt;Markierte Nachkommen
+8;B9;2,3,3;251;bestätigt;Markierte Nachkommen
+8;B9;3,1,1,1,1,1;8;bestätigt;Markierte Nachkommen
+8;B9;3,2,1,1,1;1665;bestätigt;Markierte Nachkommen
+8;B9;3,2,2,1;21007;bestätigt;Markierte Nachkommen
+8;B9;3,2,3;9472;bestätigt;Markierte Nachkommen
+8;B9;3,3,1,1;7818;bestätigt;Markierte Nachkommen
+8;B9;3,3,2;60641;bestätigt;Markierte Nachkommen
+8;B9;3,4,1;3919;bestätigt;Markierte Nachkommen
+8;B9;3,5;7;bestätigt;Lineare Klassen und Unterräume
+8;B9;4,1,1,1,1;13;bestätigt;Markierte Nachkommen
+8;B9;4,2,1,1;1958;bestätigt;Markierte Nachkommen
+8;B9;4,2,2;46803;bestätigt;Markierte Nachkommen
+8;B9;4,3,1;81079;bestätigt;Markierte Nachkommen
+8;B9;4,4;3753;bestätigt;Lineare Klassen und Unterräume
+8;B9;5,1,1,1;16;bestätigt;Markierte Nachkommen
+8;B9;5,2,1;5554;bestätigt;Markierte Nachkommen
+8;B9;5,3;1126;bestätigt;Lineare Klassen und Unterräume
+8;B9;6,1,1;21;bestätigt;Markierte Nachkommen
+8;B9;6,2;20;bestätigt;Lineare Klassen und Unterräume
+8;B9;7,1;1;bestätigt;Lineare Klassen und Unterräume
+8;B27;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B27;2,1,1,1,1,1,1;5;bestätigt;Markierte Nachkommen
+8;B27;2,2,1,1,1,1;36;bestätigt;Markierte Nachkommen
+8;B27;2,2,2,1,1;335;bestätigt;Markierte Nachkommen
+8;B27;2,2,2,2;168;bestätigt;Markierte Nachkommen
+8;B27;2,2,3,1;105;bestätigt;Markierte Nachkommen
+8;B27;2,3,1,1,1;39;bestätigt;Markierte Nachkommen
+8;B27;2,3,2,1;398;bestätigt;Markierte Nachkommen
+8;B27;2,3,3;42;bestätigt;Markierte Nachkommen
+8;B27;3,1,1,1,1,1;8;bestätigt;Markierte Nachkommen
+8;B27;3,2,1,1,1;201;bestätigt;Markierte Nachkommen
+8;B27;3,2,2,1;2263;bestätigt;Markierte Nachkommen
+8;B27;3,2,3;219;bestätigt;Markierte Nachkommen
+8;B27;3,3,1,1;823;bestätigt;Markierte Nachkommen
+8;B27;3,3,2;461;bestätigt;Markierte Nachkommen
+8;B27;3,4,1;29;bestätigt;Markierte Nachkommen
+8;B27;4,1,1,1,1;13;bestätigt;Markierte Nachkommen
+8;B27;4,2,1,1;859;bestätigt;Markierte Nachkommen
+8;B27;4,2,2;89;bestätigt;Markierte Nachkommen
+8;B27;4,3,1;209;bestätigt;Markierte Nachkommen
+8;B27;5,1,1,1;16;bestätigt;Markierte Nachkommen
+8;B27;5,2,1;15;bestätigt;Markierte Nachkommen
+8;B27;6,1,1;1;bestätigt;Markierte Nachkommen
+8;B81;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B81;2,1,1,1,1,1,1;5;bestätigt;Markierte Nachkommen
+8;B81;2,2,1,1,1,1;36;bestätigt;Markierte Nachkommen
+8;B81;2,2,2,1,1;101;bestätigt;Markierte Nachkommen
+8;B81;2,2,2,2;50;bestätigt;Markierte Nachkommen
+8;B81;2,2,3,1;4;bestätigt;Markierte Nachkommen
+8;B81;2,3,1,1,1;24;bestätigt;Markierte Nachkommen
+8;B81;2,3,2,1;18;bestätigt;Markierte Nachkommen
+8;B81;3,1,1,1,1,1;8;bestätigt;Markierte Nachkommen
+8;B81;3,2,1,1,1;132;bestätigt;Markierte Nachkommen
+8;B81;3,2,2,1;42;bestätigt;Markierte Nachkommen
+8;B81;3,3,1,1;29;bestätigt;Markierte Nachkommen
+8;B81;4,1,1,1,1;13;bestätigt;Markierte Nachkommen
+8;B81;4,2,1,1;12;bestätigt;Markierte Nachkommen
+8;B81;5,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B243;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B243;2,1,1,1,1,1,1;5;bestätigt;Markierte Nachkommen
+8;B243;2,2,1,1,1,1;24;bestätigt;Markierte Nachkommen
+8;B243;2,2,2,1,1;14;bestätigt;Markierte Nachkommen
+8;B243;2,3,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B243;3,1,1,1,1,1;8;bestätigt;Markierte Nachkommen
+8;B243;3,2,1,1,1;7;bestätigt;Markierte Nachkommen
+8;B243;4,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B729;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B729;2,1,1,1,1,1,1;5;bestätigt;Markierte Nachkommen
+8;B729;2,2,1,1,1,1;4;bestätigt;Markierte Nachkommen
+8;B729;3,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B2187;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B2187;2,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;B6561;1,1,1,1,1,1,1,1;1;bestätigt;Markierte Nachkommen
+8;H1(p=2);1,1,1,1,1,1,1,1;1;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,1,1,1,1,1,1;17;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,1,2,1,1,1;117;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,1,2,1,2;83;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,1,2,2,1;95;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,2,1,1,1,1;124;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,2,1,1,2;48;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,2,2,1,1;667;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,2,2,2;136;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,2,3,1;77;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,3,1,1,1;90;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,3,2,1;279;bestätigt;Affine Bahnsumme
+8;H1(p=2);2,3,3;67;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,1,1,1,1,1;52;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,1,2,1,1;1047;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,1,2,2;299;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,2,1,1,1;1233;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,2,2,1;13961;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,2,3;65724;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,3,1,1;3675;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,3,2;138607;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,4,1;1856;bestätigt;Affine Bahnsumme
+8;H1(p=2);3,5;15;bestätigt;Lineare Klassen und Unterräume
+8;H1(p=2);4,1,1,1,1;187;bestätigt;Affine Bahnsumme
+8;H1(p=2);4,1,2,1;5785;bestätigt;Affine Bahnsumme
+8;H1(p=2);4,2,1,1;6935;bestätigt;Affine Bahnsumme
+8;H1(p=2);4,2,2;156866;bestätigt;Affine Bahnsumme
+8;H1(p=2);4,3,1;40389;bestätigt;Affine Bahnsumme
+8;H1(p=2);4,4;5439;bestätigt;Lineare Klassen und Unterräume
+8;H1(p=2);5,1,1,1;359;bestätigt;Affine Bahnsumme
+8;H1(p=2);5,1,2;6584;bestätigt;Affine Bahnsumme
+8;H1(p=2);5,2,1;16562;bestätigt;Affine Bahnsumme
+8;H1(p=2);5,3;31492;bestätigt;Lineare Klassen und Unterräume
+8;H1(p=2);6,1,1;399;bestätigt;Affine Bahnsumme
+8;H1(p=2);6,2;2299;bestätigt;Lineare Klassen und Unterräume
+8;H1(p=2);7,1;112;bestätigt;Lineare Klassen und Unterräume
+8;H1(p=2);8;8;bestätigt;Elementare Moduln
+8;H1(p=5);4,4;4;bestätigt;Kommutator und Operator
+8;H1(p=5);5,1,1,1;2;bestätigt;Kommutator und Operator
+8;H1(p=5);5,2,1;2;bestätigt;Kommutator und Operator
+8;H1(p=5);5,3;1;bestätigt;Kommutator und Operator
+8;H1(p=5);6,1,1;12;bestätigt;Kommutator und Operator
+8;H1(p=5);6,2;20;bestätigt;Kommutator und Operator
+8;H1(p=5);7,1;9;bestätigt;Kommutator und Operator
+8;H1(p=5);8;2;bestätigt;Elementare Moduln
+8;H1(p=7);6,2;1;bestätigt;Kommutator und Operator
+8;H1(p=7);7,1;3;bestätigt;Kommutator und Operator
+8;H1(p=7);8;1;bestätigt;Elementare Moduln
+8;H3(p=7);6,1;2;bestätigt;Index und Moduln
+8;H3(p=7);7;2;bestätigt;Index und Moduln
+8;H1(p=11);6,1,1;1;bestätigt;Kommutator und Operator
+8;H1(p=11);7,1;3;bestätigt;Kommutator und Operator
+8;H1(p=11);8;1;bestätigt;Elementare Moduln
+8;H1(p=13);3,3,2;1;bestätigt;Kommutator und Operator
+8;H1(p=13);4,1,1,1,1;1;bestätigt;Kommutator und Operator
+8;H1(p=13);4,3,1;4;bestätigt;Kommutator und Operator
+8;H1(p=13);4,4;8;bestätigt;Kommutator und Operator
+8;H1(p=13);5,1,1,1;8;bestätigt;Kommutator und Operator
+8;H1(p=13);5,1,2;7;bestätigt;Kommutator und Operator
+8;H1(p=13);5,2,1;13;bestätigt;Kommutator und Operator
+8;H1(p=13);5,3;15;bestätigt;Kommutator und Operator
+8;H1(p=13);6,1,1;13;bestätigt;Kommutator und Operator
+8;H1(p=13);6,2;18;bestätigt;Kommutator und Operator
+8;H1(p=13);7,1;11;bestätigt;Kommutator und Operator
+8;H1(p=13);8;4;bestätigt;Elementare Moduln
+8;H3(p=13);3,3,1;2;bestätigt;Index und Moduln
+8;H3(p=13);4,1,1,1;4;bestätigt;Index und Moduln
+8;H3(p=13);4,3;9;bestätigt;Index und Moduln
+8;H3(p=13);5,1,1;64;bestätigt;Index und Moduln
+8;H3(p=13);5,2;81;bestätigt;Index und Moduln
+8;H3(p=13);6,1;86;bestätigt;Index und Moduln
+8;H3(p=13);7;15;bestätigt;Index und Moduln
+8;H1(p=41);8;1;bestätigt;Elementare Moduln
+8;H1(p=1093);8;1;bestätigt;Elementare Moduln
+9;A;1,1,1,1,1,1,1,1,1;1;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,1,1,1,1,1,1,1;8;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,1,2,1,1,1,1;501;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,1,2,1,2,1;429;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,1,2,2,1,1;587;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,1,2,2,2;867;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,1,1,1,1,1;483;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,1,1,2,1;275;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,2,1,1,1;2588;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,2,1,2;2602;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,2,2,1;4391;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,2,3;37;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,3,1,1;724;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,2,3,2;126;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,1,1,1,1;247;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,1,1,2;231;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,2,1,1;2236;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,2,2;566;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,3,1;690;bestätigt;Führende Relationen und affine Bahnen
+9;A;2,3,4;11;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,1,1,1,1,1,1;25;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,1,2,1,1,1;2128;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,1,2,1,2;3024;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,1,2,2,1;11875;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,1,1,1,1;1862;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,1,1,2;1404;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,2,1,1;98690;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,2,2;184403;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,3,1;1410630;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,2,4;350652;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,3,1,1,1;11773;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,3,1,2;5997;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,3,2,1;1167587;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,3,3;88225237;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,4,1,1;12670;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,4,2;380022;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,5,1;1605;bestätigt;Führende Relationen und affine Bahnen
+9;A;3,6;1;bestätigt;Lineare Klassen und Unterräume
+9;A;4,1,1,1,1,1;50;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,1,2,1,1;17054;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,1,2,2;137716;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,2,1,1,1;10553;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,2,2,1;13223857;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,2,3;178329774;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,3,1,1;1487691;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,3,2;68652567;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,4,1;2007055;bestätigt;Führende Relationen und affine Bahnen
+9;A;4,5;66667;bestätigt;Lineare Klassen und Unterräume
+9;A;5,1,1,1,1;79;bestätigt;Führende Relationen und affine Bahnen
+9;A;5,1,2,1;338391;bestätigt;Führende Relationen und affine Bahnen
+9;A;5,2,1,1;179627;bestätigt;Führende Relationen und affine Bahnen
+9;A;5,2,2;584439916;bestätigt;Führende Relationen und affine Bahnen
+9;A;5,3,1;100451014;bestätigt;Führende Relationen und affine Bahnen
+9;A;5,4;3676421905;bestätigt;Lineare Klassen und Unterräume
+9;A;6,1,1,1;110;bestätigt;Führende Relationen und affine Bahnen
+9;A;6,1,2;49815;bestätigt;Führende Relationen und affine Bahnen
+9;A;6,2,1;63206;bestätigt;Führende Relationen und affine Bahnen
+9;A;6,3;1220110640;bestätigt;Lineare Klassen und Unterräume
+9;A;7,1,1;47;bestätigt;Führende Relationen und affine Bahnen
+9;A;7,2;1713;bestätigt;Lineare Klassen und Unterräume
+9;A;8,1;12;bestätigt;Lineare Klassen und Unterräume
+9;A;9;1;bestätigt;Elementare Moduln
+9;B3;1,1,1,1,1,1,1,1,1;1;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,1,1,1,1,1,1,1;30;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,1,2,1,1,1,1;2928;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,1,2,1,2,1;2904;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,1,2,2,1,1;4413;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,1,2,2,2;4929;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,1,1,1,1,1;2335;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,1,1,2,1;1348;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,2,1,1,1;16452;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,2,1,2;18775;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,2,2,1;29390;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,2,3;204;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,3,1,1;4487;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,2,3,2;653;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,1,1,1,1;1392;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,1,1,2;1539;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,2,1,1;14399;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,2,2;3309;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,3,1;3563;bestätigt;Führende Relationen und affine Bahnen
+9;B3;2,3,4;33;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,1,1,1,1,1,1;171;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,1,2,1,1,1;29860;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,1,2,1,2;42993;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,1,2,2,1;237296;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,1,1,1,1;20791;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,1,1,2;15813;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,2,1,1;1575658;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,2,2;4414268;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,3,1;35610260;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,2,4;7080153;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,3,1,1,1;182309;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,3,1,2;146766;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,3,2,1;28861150;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,3,3;1147744470;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,4,1,1;217515;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,4,2;5363290;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,5,1;29283;bestätigt;Führende Relationen und affine Bahnen
+9;B3;3,6;1;bestätigt;Lineare Klassen und Unterräume
+9;B3;4,1,1,1,1,1;523;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,1,2,1,1;845846;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,1,2,2;9514896;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,2,1,1,1;452761;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,2,2,1;970992360;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,2,3;10202767104;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,3,1,1;108908668;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,3,2;4377407681;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,4,1;147874682;bestätigt;Führende Relationen und affine Bahnen
+9;B3;4,5;5022027;bestätigt;Lineare Klassen und Unterräume
+9;B3;5,1,1,1,1;933;bestätigt;Führende Relationen und affine Bahnen
+9;B3;5,1,2,1;62678114;bestätigt;Führende Relationen und affine Bahnen
+9;B3;5,2,1,1;31615868;bestätigt;Führende Relationen und affine Bahnen
+9;B3;5,2,2;139567508980;bestätigt;Führende Relationen und affine Bahnen
+9;B3;5,3,1;23638772951;bestätigt;Führende Relationen und affine Bahnen
+9;B3;5,4;889251159237;bestätigt;Lineare Klassen und Unterräume
+9;B3;6,1,1,1;1544;bestätigt;Führende Relationen und affine Bahnen
+9;B3;6,1,2;17847850;bestätigt;Führende Relationen und affine Bahnen
+9;B3;6,2,1;15497645;bestätigt;Führende Relationen und affine Bahnen
+9;B3;6,3;883704663958;bestätigt;Lineare Klassen und Unterräume
+9;B3;7,1,1;364;bestätigt;Führende Relationen und affine Bahnen
+9;B3;7,2;361198;bestätigt;Lineare Klassen und Unterräume
+9;B3;8,1;39;bestätigt;Lineare Klassen und Unterräume
+9;B3;9;1;bestätigt;Elementare Moduln
+9;B9;1,1,1,1,1,1,1,1,1;1;bestätigt;Markierte Relationen
+9;B9;2,1,1,1,1,1,1,1;5;bestätigt;Markierte Relationen
+9;B9;2,2,1,1,1,1,1;3480;bestätigt;Markierte Relationen
+9;B9;2,2,1,1,2,1;1962;bestätigt;Markierte Relationen
+9;B9;2,2,2,1,1,1;8753;bestätigt;Markierte Relationen
+9;B9;2,2,2,1,2;8586;bestätigt;Markierte Relationen
+9;B9;2,2,2,2,1;13824;bestätigt;Markierte Relationen
+9;B9;2,2,2,3;138;bestätigt;Markierte Relationen
+9;B9;2,2,3,1,1;3424;bestätigt;Markierte Relationen
+9;B9;2,2,3,2;500;bestätigt;Markierte Relationen
+9;B9;2,3,1,1,1,1;2148;bestätigt;Markierte Relationen
+9;B9;2,3,1,1,2;2268;bestätigt;Markierte Relationen
+9;B9;2,3,2,1,1;16233;bestätigt;Markierte Relationen
+9;B9;2,3,2,2;4302;bestätigt;Markierte Relationen
+9;B9;2,3,3,1;5036;bestätigt;Markierte Relationen
+9;B9;2,3,4;33;bestätigt;Markierte Relationen
+9;B9;3,1,1,1,1,1,1;8;bestätigt;Markierte Relationen
+9;B9;3,2,1,1,1,1;9624;bestätigt;Markierte Relationen
+9;B9;3,2,1,1,2;16236;bestätigt;Markierte Relationen
+9;B9;3,2,2,1,1;125218;bestätigt;Markierte Relationen
+9;B9;3,2,2,2;91377;bestätigt;Markierte Relationen
+9;B9;3,2,3,1;141925;bestätigt;Markierte Relationen
+9;B9;3,3,1,1,1;38512;bestätigt;Markierte Relationen
+9;B9;3,3,2,1;1064513;bestätigt;Markierte Relationen
+9;B9;3,3,3;1742462;bestätigt;Markierte Relationen
+9;B9;3,4,1,1;49060;bestätigt;Markierte Relationen
+9;B9;3,4,2;1881195;bestätigt;Markierte Relationen
+9;B9;3,5,1;10840;bestätigt;Markierte Relationen
+9;B9;3,6;1;bestätigt;Lineare Klassen und Unterräume
+9;B9;4,1,1,1,1,1;13;bestätigt;Markierte Relationen
+9;B9;4,2,1,1,1;5743;bestätigt;Markierte Relationen
+9;B9;4,2,2,1;1262027;bestätigt;Markierte Relationen
+9;B9;4,2,3;14306604;bestätigt;Markierte Relationen
+9;B9;4,3,1,1;297300;bestätigt;Markierte Relationen
+9;B9;4,3,2;17247177;bestätigt;Markierte Relationen
+9;B9;4,4,1;2413029;bestätigt;Markierte Relationen
+9;B9;4,5;24620;bestätigt;Lineare Klassen und Unterräume
+9;B9;5,1,1,1,1;16;bestätigt;Markierte Relationen
+9;B9;5,2,1,1;7558;bestätigt;Markierte Relationen
+9;B9;5,2,2;1203664;bestätigt;Markierte Relationen
+9;B9;5,3,1;130900032;bestätigt;Markierte Relationen
+9;B9;5,4;5080272;bestätigt;Lineare Klassen und Unterräume
+9;B9;6,1,1,1;21;bestätigt;Markierte Relationen
+9;B9;6,2,1;45682;bestätigt;Markierte Relationen
+9;B9;6,3;8154;bestätigt;Lineare Klassen und Unterräume
+9;B9;7,1,1;24;bestätigt;Markierte Relationen
+9;B9;7,2;23;bestätigt;Lineare Klassen und Unterräume
+9;B9;8,1;1;bestätigt;Lineare Klassen und Unterräume
+9;B27;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B27;2,1,1,1,1,1,1,1;5;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,1,1,1,1,1;36;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,2,1,1,1;986;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,2,1,2;135;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,2,2,1;972;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,3,1,1;1516;bestätigt;Zyklische Erweiterungen
+9;B27;2,2,3,2;419;bestätigt;Zyklische Erweiterungen
+9;B27;2,3,1,1,1,1;39;bestätigt;Zyklische Erweiterungen
+9;B27;2,3,2,1,1;1422;bestätigt;Zyklische Erweiterungen
+9;B27;2,3,2,2;1188;bestätigt;Zyklische Erweiterungen
+9;B27;2,3,3,1;1433;bestätigt;Zyklische Erweiterungen
+9;B27;2,3,4;18;bestätigt;Zyklische Erweiterungen
+9;B27;3,1,1,1,1,1,1;8;bestätigt;Zyklische Erweiterungen
+9;B27;3,2,1,1,1,1;201;bestätigt;Zyklische Erweiterungen
+9;B27;3,2,2,1,1;4194;bestätigt;Zyklische Erweiterungen
+9;B27;3,2,2,2;13191;bestätigt;Zyklische Erweiterungen
+9;B27;3,2,3,1;15268;bestätigt;Zyklische Erweiterungen
+9;B27;3,3,1,1,1;1979;bestätigt;Zyklische Erweiterungen
+9;B27;3,3,2,1;62061;bestätigt;Zyklische Erweiterungen
+9;B27;3,3,3;7795;bestätigt;Zyklische Erweiterungen
+9;B27;3,4,1,1;2623;bestätigt;Zyklische Erweiterungen
+9;B27;3,4,2;1707;bestätigt;Zyklische Erweiterungen
+9;B27;3,5,1;7;bestätigt;Zyklische Erweiterungen
+9;B27;4,1,1,1,1,1;13;bestätigt;Zyklische Erweiterungen
+9;B27;4,2,1,1,1;1054;bestätigt;Zyklische Erweiterungen
+9;B27;4,2,2,1;44444;bestätigt;Zyklische Erweiterungen
+9;B27;4,2,3;3878;bestätigt;Zyklische Erweiterungen
+9;B27;4,3,1,1;76143;bestätigt;Zyklische Erweiterungen
+9;B27;4,3,2;5599;bestätigt;Zyklische Erweiterungen
+9;B27;4,4,1;3753;bestätigt;Zyklische Erweiterungen
+9;B27;5,1,1,1,1;16;bestätigt;Zyklische Erweiterungen
+9;B27;5,2,1,1;5441;bestätigt;Zyklische Erweiterungen
+9;B27;5,2,2;140;bestätigt;Zyklische Erweiterungen
+9;B27;5,3,1;1126;bestätigt;Zyklische Erweiterungen
+9;B27;6,1,1,1;21;bestätigt;Zyklische Erweiterungen
+9;B27;6,2,1;20;bestätigt;Zyklische Erweiterungen
+9;B27;7,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B81;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B81;2,1,1,1,1,1,1,1;5;bestätigt;Zyklische Erweiterungen
+9;B81;2,2,1,1,1,1,1;36;bestätigt;Zyklische Erweiterungen
+9;B81;2,2,2,1,1,1;149;bestätigt;Zyklische Erweiterungen
+9;B81;2,2,2,2,1;453;bestätigt;Zyklische Erweiterungen
+9;B81;2,2,3,1,1;61;bestätigt;Zyklische Erweiterungen
+9;B81;2,2,3,2;44;bestätigt;Zyklische Erweiterungen
+9;B81;2,3,1,1,1,1;39;bestätigt;Zyklische Erweiterungen
+9;B81;2,3,2,1,1;344;bestätigt;Zyklische Erweiterungen
+9;B81;2,3,2,2;81;bestätigt;Zyklische Erweiterungen
+9;B81;2,3,3,1;42;bestätigt;Zyklische Erweiterungen
+9;B81;3,1,1,1,1,1,1;8;bestätigt;Zyklische Erweiterungen
+9;B81;3,2,1,1,1,1;201;bestätigt;Zyklische Erweiterungen
+9;B81;3,2,2,1,1;2127;bestätigt;Zyklische Erweiterungen
+9;B81;3,2,2,2;172;bestätigt;Zyklische Erweiterungen
+9;B81;3,2,3,1;219;bestätigt;Zyklische Erweiterungen
+9;B81;3,3,1,1,1;823;bestätigt;Zyklische Erweiterungen
+9;B81;3,3,2,1;461;bestätigt;Zyklische Erweiterungen
+9;B81;3,4,1,1;29;bestätigt;Zyklische Erweiterungen
+9;B81;4,1,1,1,1,1;13;bestätigt;Zyklische Erweiterungen
+9;B81;4,2,1,1,1;859;bestätigt;Zyklische Erweiterungen
+9;B81;4,2,2,1;89;bestätigt;Zyklische Erweiterungen
+9;B81;4,3,1,1;209;bestätigt;Zyklische Erweiterungen
+9;B81;5,1,1,1,1;16;bestätigt;Zyklische Erweiterungen
+9;B81;5,2,1,1;15;bestätigt;Zyklische Erweiterungen
+9;B81;6,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B243;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B243;2,1,1,1,1,1,1,1;5;bestätigt;Zyklische Erweiterungen
+9;B243;2,2,1,1,1,1,1;36;bestätigt;Zyklische Erweiterungen
+9;B243;2,2,2,1,1,1;101;bestätigt;Zyklische Erweiterungen
+9;B243;2,2,2,2,1;50;bestätigt;Zyklische Erweiterungen
+9;B243;2,2,3,1,1;4;bestätigt;Zyklische Erweiterungen
+9;B243;2,3,1,1,1,1;24;bestätigt;Zyklische Erweiterungen
+9;B243;2,3,2,1,1;18;bestätigt;Zyklische Erweiterungen
+9;B243;3,1,1,1,1,1,1;8;bestätigt;Zyklische Erweiterungen
+9;B243;3,2,1,1,1,1;132;bestätigt;Zyklische Erweiterungen
+9;B243;3,2,2,1,1;42;bestätigt;Zyklische Erweiterungen
+9;B243;3,3,1,1,1;29;bestätigt;Zyklische Erweiterungen
+9;B243;4,1,1,1,1,1;13;bestätigt;Zyklische Erweiterungen
+9;B243;4,2,1,1,1;12;bestätigt;Zyklische Erweiterungen
+9;B243;5,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B729;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B729;2,1,1,1,1,1,1,1;5;bestätigt;Zyklische Erweiterungen
+9;B729;2,2,1,1,1,1,1;24;bestätigt;Zyklische Erweiterungen
+9;B729;2,2,2,1,1,1;14;bestätigt;Zyklische Erweiterungen
+9;B729;2,3,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B729;3,1,1,1,1,1,1;8;bestätigt;Zyklische Erweiterungen
+9;B729;3,2,1,1,1,1;7;bestätigt;Zyklische Erweiterungen
+9;B729;4,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B2187;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B2187;2,1,1,1,1,1,1,1;5;bestätigt;Zyklische Erweiterungen
+9;B2187;2,2,1,1,1,1,1;4;bestätigt;Zyklische Erweiterungen
+9;B2187;3,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B6561;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B6561;2,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;B19683;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Erweiterungen
+9;H1(p=2);1,1,1,1,1,1,1,1,1;1;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,1,1,1,1,1,1,1;12;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,1,2,1,1,1,1;390;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,1,2,1,2,1;192;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,1,2,2,1,1;97;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,1,2,2,2;591;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,1,1,1,1,1;151;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,1,1,2,1;115;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,2,1,1,1;1074;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,2,1,2;675;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,2,2,1;1813;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,2,3;29;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,3,1,1;452;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,2,3,2;132;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,1,1,1,1;125;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,1,1,2;84;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,2,1,1;1041;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,2,2;306;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,3,1;585;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);2,3,4;19;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,1,1,1,1,1,1;66;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,1,2,1,1,1;1419;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,1,2,1,2;1353;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,1,2,2,1;2060;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,1,1,1,1;1548;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,1,1,2;795;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,2,1,1;59342;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,2,2;18711;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,3,1;92361;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,2,4;164022;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,3,1,1,1;7822;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,3,1,2;924;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,3,2,1;110217;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,3,3;88288182;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,4,1,1;8218;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,4,2;363818;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,5,1;1369;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);3,6;3;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);4,1,1,1,1,1;158;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,1,2,1,1;8750;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,1,2,2;10323;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,2,1,1,1;9503;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,2,2,1;779884;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,2,3;61599715;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,3,1,1;172857;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,3,2;24615354;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,4,1;307908;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);4,5;8813;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);5,1,1,1,1;402;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);5,1,2,1;55514;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);5,2,1,1;53102;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);5,2,2;5105059;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);5,3,1;2426680;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);5,4;1969354;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);6,1,1,1;684;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);6,1,2;35928;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);6,2,1;94107;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);6,3;2108197;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);7,1,1;620;bestätigt;Führende Relationen und affine Bahnen
+9;H1(p=2);7,2;6639;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);8,1;156;bestätigt;Lineare Klassen und Unterräume
+9;H1(p=2);9;9;bestätigt;Elementare Moduln
+9;H1(p=5);4,4,1;2;bestätigt;Kommutator und Operator
+9;H1(p=5);4,5;8;bestätigt;Kommutator und Operator
+9;H1(p=5);5,1,1,1,1;2;bestätigt;Kommutator und Operator
+9;H1(p=5);5,2,1,1;2;bestätigt;Kommutator und Operator
+9;H1(p=5);5,3,1;1;bestätigt;Kommutator und Operator
+9;H1(p=5);5,4;73;bestätigt;Kommutator und Operator
+9;H1(p=5);6,1,1,1;16;bestätigt;Kommutator und Operator
+9;H1(p=5);6,1,2;41;bestätigt;Kommutator und Operator
+9;H1(p=5);6,2,1;70;bestätigt;Kommutator und Operator
+9;H1(p=5);6,3;20;bestätigt;Kommutator und Operator
+9;H1(p=5);7,1,1;26;bestätigt;Kommutator und Operator
+9;H1(p=5);7,2;85;bestätigt;Kommutator und Operator
+9;H1(p=5);8,1;15;bestätigt;Kommutator und Operator
+9;H1(p=5);9;2;bestätigt;Elementare Moduln
+9;H1(p=7);6,3;1;bestätigt;Kommutator und Operator
+9;H1(p=7);7,1,1;2;bestätigt;Kommutator und Operator
+9;H1(p=7);7,2;4;bestätigt;Kommutator und Operator
+9;H1(p=7);8,1;7;bestätigt;Kommutator und Operator
+9;H1(p=7);9;1;bestätigt;Elementare Moduln
+9;H3(p=7);6,2;2;bestätigt;Index und Moduln
+9;H3(p=7);7,1;13;bestätigt;Index und Moduln
+9;H3(p=7);8;4;bestätigt;Index und Moduln
+9;H1(p=11);6,1,1,1;1;bestätigt;Kommutator und Operator
+9;H1(p=11);7,1,1;6;bestätigt;Kommutator und Operator
+9;H1(p=11);7,2;3;bestätigt;Kommutator und Operator
+9;H1(p=11);8,1;4;bestätigt;Kommutator und Operator
+9;H1(p=11);9;1;bestätigt;Elementare Moduln
+9;H1(p=13);3,3,3;3;bestätigt;Kommutator und Operator
+9;H1(p=13);3,6;1;bestätigt;Kommutator und Operator
+9;H1(p=13);4,1,1,1,1,1;1;bestätigt;Kommutator und Operator
+9;H1(p=13);4,3,2;3;bestätigt;Kommutator und Operator
+9;H1(p=13);4,4,1;12;bestätigt;Kommutator und Operator
+9;H1(p=13);5,1,1,1,1;9;bestätigt;Kommutator und Operator
+9;H1(p=13);5,1,2,1;24;bestätigt;Kommutator und Operator
+9;H1(p=13);5,2,1,1;35;bestätigt;Kommutator und Operator
+9;H1(p=13);5,2,2;21;bestätigt;Kommutator und Operator
+9;H1(p=13);5,3,1;19;bestätigt;Kommutator und Operator
+9;H1(p=13);5,4;105;bestätigt;Kommutator und Operator
+9;H1(p=13);6,1,1,1;24;bestätigt;Kommutator und Operator
+9;H1(p=13);6,1,2;100;bestätigt;Kommutator und Operator
+9;H1(p=13);6,2,1;153;bestätigt;Kommutator und Operator
+9;H1(p=13);6,3;76;bestätigt;Kommutator und Operator
+9;H1(p=13);7,1,1;26;bestätigt;Kommutator und Operator
+9;H1(p=13);7,2;64;bestätigt;Kommutator und Operator
+9;H1(p=13);8,1;20;bestätigt;Kommutator und Operator
+9;H1(p=13);9;9;bestätigt;Elementare Moduln
+9;H3(p=13);3,3,2;2;bestätigt;Index und Moduln
+9;H3(p=13);4,1,1,1,1;4;bestätigt;Index und Moduln
+9;H3(p=13);4,3,1;9;bestätigt;Index und Moduln
+9;H3(p=13);4,4;17;bestätigt;Index und Moduln
+9;H3(p=13);5,1,1,1;117;bestätigt;Index und Moduln
+9;H3(p=13);5,1,2;520;bestätigt;Index und Moduln
+9;H3(p=13);5,2,1;598;bestätigt;Index und Moduln
+9;H3(p=13);5,3;124;bestätigt;Index und Moduln
+9;H3(p=13);6,1,1;444;bestätigt;Index und Moduln
+9;H3(p=13);6,2;1451;bestätigt;Index und Moduln
+9;H3(p=13);7,1;307;bestätigt;Index und Moduln
+9;H3(p=13);8;24;bestätigt;Index und Moduln
+9;H1(p=41);8,1;1;bestätigt;Kommutator und Operator
+9;H1(p=41);9;1;bestätigt;Elementare Moduln
+9;H1(p=757);9;1;bestätigt;Elementare Moduln
+9;H1(p=1093);8,1;1;bestätigt;Kommutator und Operator
+9;H1(p=1093);9;1;bestätigt;Elementare Moduln
