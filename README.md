@@ -59,7 +59,7 @@ python3 -B programme/count.py 3np 9 13
 python3 -B programme/check.py
 ```
 
-The [program guide](programme/README.md) explains the [CSV tables](results), the optional recomputations and the limits of this package. The programs check the tables and repeat selected counting steps. A full rerun of the original enumerations would require additional code, input lists and intermediate data. The [Lean guide](lean/README.md) describes the separate proof check.
+The [program guide](programme/README.md) explains the [CSV tables](results), the optional recomputations and the limits of this package. The programs check the tables and repeat selected counting steps. For order 8192, [8192-recompute](8192-recompute/README.md) computes all 309 profile counts from source (about one hour with 20 threads; GAP with SmallGrp). It reproduces the published values; 142 profiles have only one computation route there, and it is not an independent third proof. For the other orders, a full rerun of the original enumerations would require additional code, input lists and intermediate data. The [Lean guide](lean/README.md) describes the separate proof check.
 
 Run `sha256sum -c SHA256SUMS` to check the files in this distribution.
 
