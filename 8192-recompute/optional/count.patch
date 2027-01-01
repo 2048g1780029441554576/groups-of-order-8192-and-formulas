@@ -1,0 +1,265 @@
+--- a/src/iteration.c
++++ b/src/iteration.c
+@@ -38,6 +38,8 @@
+    int ***auts;
+    register int group_nmr, first = 1;
+    int next_class = 0;
++   long long number_all = 0;
++   FILE *counts;
+    FILE *descendant_file;
+    char name[MAXWORD];
+    char *s, *t;
+@@ -65,7 +67,7 @@
+ 
+    descendant_file = OpenFile(name, "w+");
+ 
+-   for (group_nmr = first; group_nmr <= nmr_of_descendants; ++group_nmr)
++   for (group_nmr = first; group_nmr <= nmr_of_descendants; ++group_nmr) {
+       next_class += construct(call_depth,
+                               flag,
+                               ITERATION,
+@@ -77,6 +79,12 @@
+                               pga,
+                               pcp);
+ 
++      number_all += pga->nmr_of_descendants;
++   }
++   counts = OpenFile("class_totals", call_depth == 1 ? "w" : "a");
++   fprintf(counts, "%d %lld %d\n", call_depth, number_all, next_class);
++   CloseFile(counts);
++
+    if (call_depth != 1)
+       CloseFile(input_file);
+ 
+--- a/src/setup_reps.c
++++ b/src/setup_reps.c
+@@ -44,6 +44,14 @@
+    MP_INT original_aut; /* copy of automorphism order */
+ #endif
+ 
++   /* Counting only. One descendant per orbit, no need to process
++      the representatives of the last class. */
++   if (pga->final_stage && IterationClassBound != 0 &&
++       pcp->cc == IterationClassBound && !StandardPresentation) {
++      pga->nmr_of_descendants += nmr_of_reps;
++      return;
++   }
++
+    soluble_group = (pga->soluble || pga->Degree == 1 || pga->nmr_of_perms == 0);
+ 
+    tmp_file = TemporaryFile();
+@@ -184,7 +192,7 @@
+ 
+       /* should we write a description of group to GAP file? */
+       if (pga->capable || pga->terminal) {
+-         if (Group_library == GAP_LIBRARY) {
++         if (0 && Group_library == GAP_LIBRARY) {
+             if (Group_library_file != NULL)
+                GAP_library = OpenFile(Group_library_file, "a+");
+             else
+@@ -239,7 +247,7 @@
+ #endif
+ 
+    if (pga->final_stage && (pga->capable || pga->terminal) && !no_stabiliser) {
+-      if (Group_library == GAP_LIBRARY) {
++      if (0 && Group_library == GAP_LIBRARY) {
+          GAP_library = OpenFile("GAP_library", "a+");
+          GAP_auts(GAP_library, central, stabiliser, pga, pcp);
+          CloseFile(GAP_library);
+--- a/src/reduced_covers.c
++++ b/src/reduced_covers.c
+@@ -12,6 +12,64 @@
+ #include "pga_vars.h"
+ #include "constants.h"
+ #include "pq_functions.h"
++#include "global.h"
++/* One-step quotients over F2 correspond to hyperplanes ker(v).
++   The ones supplementing the nucleus N have v restricted to N
++   nonzero. The first r basis vectors span N. Count components of
++   the graph with edges v -- Av, for the supplied automorphisms A.
++   In the normal matrix convention A_ij is coordinate j of image i.
++   The pullbacks give the same orbits as the inverse action. */
++static unsigned root_hyper(unsigned *parent, unsigned v)
++{
++   while (parent[v] != v) {
++      parent[v] = parent[parent[v]];
++      v = parent[v];
++   }
++   return v;
++}
++
++static int count_hyper(int ***auts, struct pga_vars *pga, struct pcp_vars *pcp)
++{
++   const int q = pga->multiplicator_rank, r = pga->nuclear_rank;
++   int offset = y_address[pcp->clend + pcp->cc - 1] + 1;
++   unsigned degree = 1u << q, mask = (1u << r) - 1u;
++   unsigned count = degree - (degree >> r);
++   unsigned *parent = malloc(degree * sizeof(unsigned));
++   unsigned images[24];
++   if (!parent || r <= 0 || r > q || q > 22 || offset+q-1 != pcp->lastg) abort();
++   for (unsigned v=0; v<degree; v++) parent[v]=v;
++   for (int a=1; a<=pga->m; a++) {
++      int same=1;
++      for (int j=0; j<q; j++) {
++         unsigned b=0;
++         for (int i=0; i<q; i++) {
++            int z=auts[a][offset+i][offset+j];
++            if (z!=0 && z!=1) abort();
++            b |= (unsigned)z << i;
++         }
++         if (b!=(1u << j)) same=0;
++         images[j]=b;
++      }
++      if (same) continue;
++      /* Gray code changes bit ctz(t) at time t. */
++      unsigned w=0;
++      for (unsigned t=1; t<degree; t++) {
++         unsigned v=t^(t>>1);
++         w ^= images[__builtin_ctz(t)];
++         if (w==0 || (!(v&mask))!=(!(w&mask))) abort();
++         if ((v&mask) && v!=w) {
++            unsigned x=root_hyper(parent,v), y=root_hyper(parent,w);
++            if (x != y) {
++               if (x<y) parent[y]=x; else parent[x]=y;
++               count--;
++            }
++         }
++      }
++   }
++   free(parent);
++   return (int)count;
++}
++
+ 
+ void trace_details(struct pga_vars *pga);
+ 
+@@ -57,6 +115,14 @@
+       print_auts(pga->m, pcp->lastg, auts, pcp);
+    }
+ 
++   if (pcp->p == 2 && pga->step_size == 1 && pga->fixed == 0 &&
++       pcp->cc == IterationClassBound && pga->multiplicator_rank <= 22) {
++      pga->nmr_of_descendants += count_hyper(auts, pga, pcp);
++      return 0;
++   }
++   /* Single step where the whole permutation domain is small. */
++   if (pga->step_size == 1 && pga->multiplicator_rank <= 17)
++      k = pga->multiplicator_rank;
+    /* find range of permitted step sizes */
+    step_range(k, &lower_step, &upper_step, auts, pga, pcp);
+ 
+--- a/src/permute_subgroups.c
++++ b/src/permute_subgroups.c
+@@ -105,6 +105,41 @@
+ {
+    register int i;
+ 
++   /* Binary, one-row standard matrices: the leading 1 is the
++      pivot. Subsequent entries form the little-endian displacement
++      in the corresponding definition set. Compute the matrix action
++      on all labels in Gray-code order. */
++   if (pga->p==2 && pga->s==1 && pga->q<=23) {
++      unsigned cols[24], base[24];
++      int q=pga->q;
++      pga->nmr_subgroups=0;
++      for (int j=0;j<q;j++) {
++         unsigned b=0;
++         for (int a=0;a<q;a++) b|=(unsigned)A[a][j]<<a;
++         cols[j]=b;
++         base[j]=0;
++      }
++      for (int u=0;u<pga->nmr_def_sets;u++) {
++         unsigned pivot=__builtin_ctz(pga->list[u]);
++         base[pivot]=1+pga->offset[u];
++      }
++      for (int u=0;u<pga->nmr_def_sets;u++) {
++         unsigned pivot=__builtin_ctz(pga->list[u]);
++         unsigned n=1u<<pga->available[u], w=cols[pivot];
++         if (pga->available[u]!=q-1-(int)pivot) abort();
++         for (unsigned t=0;t<n;t++) {
++            if (t) w ^= cols[pivot+1+__builtin_ctz(t)];
++            if (!w) abort();
++            unsigned j=__builtin_ctz(w);
++            if (!base[j]) abort();
++            permutation[base[pivot]+(t^(t>>1))]=base[j]+(w>>(j+1));
++         }
++         pga->nmr_subgroups+=n;
++      }
++      if (pga->nmr_subgroups!=pga->Degree) abort();
++      return;
++   }
++
+    if (pga->s != 0) {
+       /* process each definition set in turn */
+       pga->nmr_subgroups = 0;
+--- a/src/collect.c
++++ b/src/collect.c
+@@ -10,6 +10,8 @@
+ #include "pq_defs.h"
+ #include "pcp_vars.h"
+ #include "constants.h"
++#undef STACK_SIZE
++#define STACK_SIZE 1024
+ #define MAXEXP (1 << 30)
+ 
+ void stack_overflow(void);
+--- a/src/collectp2.c
++++ b/src/collectp2.c
+@@ -10,6 +10,8 @@
+ #include "pq_defs.h"
+ #include "pcp_vars.h"
+ #include "constants.h"
++#undef STACK_SIZE
++#define STACK_SIZE 1024
+ 
+ void
+ add_p2string(int string, int length, int collected_part, struct pcp_vars *pcp);
+--- a/src/construct.c
++++ b/src/construct.c
+@@ -49,10 +49,13 @@
+    int x_dim, y_dim;
+    FILE *tmp_file;
+    Logical change;
++   int initial_m=0, initial_n=0;
+ 
+    if (option == ITERATION) {
+       restore_pcp(start_file, pcp);
+       auts = restore_pga(start_file, pga, pcp);
++      initial_m = pga->multiplicator_rank;
++      initial_n = pga->nuclear_rank;
+       /* enforce any law on the p-covering group of starting group */
+       if (call_depth == 1)
+          enforce_laws(flag, pga, pcp);
+@@ -130,6 +133,11 @@
+       break;
+    } /* switch */
+ 
++   if (option == ITERATION && call_depth == 2 && getenv("CHECK_MIDDLE")) {
++      FILE *audit = OpenFile("middle_counts", "a");
++      fprintf(audit, "%d %d %d\n", initial_m, initial_n, nmr_of_descendants);
++      CloseFile(audit);
++   }
+    /* were terminal groups processed? */
+    if (pga->terminal)
+       return nmr_of_descendants;
+--- a/src/TemporaryFile.c
++++ b/src/TemporaryFile.c
+@@ -17,7 +17,17 @@
+ 
++#include <unistd.h>
++#include <stdlib.h>
+ FILE *TemporaryFile(void)
+ {
+-   FILE *file = tmpfile();
++   /* The process runs in its own private, writable working directory. */
++   char name[] = "scratch-XXXXXX";
++   int fd = mkstemp(name);
++   if (fd < 0 || unlink(name) != 0) {
++      perror("Cannot create private scratch file");
++      exit(FAILURE);
++   }
++   FILE *file = fdopen(fd, "w+b");
++   if (!file) close(fd);
+ 
+    if (file == NULL) {
+       perror("Cannot open temporary file");
