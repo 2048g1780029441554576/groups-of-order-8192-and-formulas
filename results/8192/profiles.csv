@@ -1,0 +1,310 @@
+Nr;Klasse;Profil;Anzahl;N;Z;Prüfgruppe;Weg N;Weg Z
+1;1;13;1;N01;Z01;V0;elementarabelsch;Eindeutigkeit der elementarabelschen Gruppe
+2;2;4,9;6;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+3;2;5,8;24674377387;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+4;2;6,7;54009982733758438888;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+5;2;7,6;113273954569530512246206580;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+6;2;8,5;28657008162920388436021790038;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+7;2;9,4;108658681134853323304228384;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+8;2;10,3;762683976225945991;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+9;2;11,2;43637;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+10;2;12,1;18;N02;Z02;V0;Frobenius-Bahnen und Birkhoff;Einbettungen über Sockelbilder in den Quadrikenraum
+11;3;3,3,7;0;N03;Z03;V0;duale Fahnenmomente;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+12;3;3,4,6;490939;N03;Z03;V0;duale Fahnenmomente;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;3;3,5,5;768003530;N03;Z03;V0;duale Fahnenmomente;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+14;3;3,6,4;21257073135;N03;Z03;V0;duale Fahnenmomente;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+15;3;4,3,6;282567008;N04;Z03;V0;Fahnen und kleine Fixräume;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+16;3;4,4,5;105104776422;N04;Z03;V0;Fahnen und kleine Fixräume;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+17;3;4,5,4;535370901788;N04;Z03;V0;Fahnen und kleine Fixräume;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+18;3;4,6,3;456674630595;N03;Z04;V0;duale Fahnenmomente;Eigene duale GL4-Bahnen und PC-Fixpunkte
+19;3;4,7,2;86461084766;N03;Z04;V0;duale Fahnenmomente;Eigene duale GL4-Bahnen und PC-Fixpunkte
+20;3;4,8,1;9636254;N05;Z05;V0;A6 Träger und Oberräume 256 Bit + duale Fahnenmomente;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+21;3;5,3,5;24304974215838;N06;Z03;V0;Quadrattafeln mit bewegten Räumen;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+22;3;5,4,4;75014953522952;N06;Z03;V0;Quadrattafeln mit bewegten Räumen;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+23;3;5,5,3;47719155213864;N07;Z06;V8;Hyperebenenschnitt und affine Fixpunkte;Strom K3 + Gegenweg N mit Hyperebenenschnitt
+24;3;5,6,2;17721985381335;N08;Z07;V7;Gemeinsame Summation von Kopplungen und Oberräumen;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+25;3;5,7,1;6419858554937;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+26;3;6,3,4;4446973065974955;N06;Z03;V0;Quadrattafeln mit bewegten Räumen;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+27;3;6,4,3;424513291222757329;N07;Z06;V8;Hyperebenenschnitt und affine Fixpunkte;Strom K3 + Gegenweg N mit Hyperebenenschnitt
+28;3;6,5,2;1476315222558824555;N08;Z07;V7;Gemeinsame Summation von Kopplungen und Oberräumen;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+29;3;6,6,1;25618146034164941353;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+30;3;7,3,3;2561447142224819416;N07;Z08;V8;Hyperebenenschnitt und affine Fixpunkte;Graphen K3 + Gegenweg N mit Hyperebenenschnitt
+31;3;7,4,2;41909944374100741939;N10;Z07;V7;Kopplungstypen mit zwei Zeilen;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+32;3;7,5,1;207696837956762095839611;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+33;3;8,2,3;321845066808936;N11;Z09;V0;Träger von zwei Quadriken;Doppelte Inzidenzzählung und PC-Rechnung über reduzierte Vorstufen
+34;3;8,3,2;31082425235842347;N10;Z07;V7;Kopplungstypen mit zwei Zeilen;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+35;3;8,4,1;98515109344198756891861;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+36;3;9,2,2;111603327;N11;Z09;V0;Träger von zwei Quadriken;Doppelte Inzidenzzählung und PC-Rechnung über reduzierte Vorstufen
+37;3;9,3,1;332070563614782890;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+38;3;10,2,1;3934877;N09;Z05;V0;A6 Träger und Oberräume 256 Bit;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+39;3;11,1,1;45;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+40;4;2,2,3,6;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+41;4;2,3,3,5;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+42;4;2,3,4,4;3857;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+43;4;2,3,5,3;16711;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+44;4;3,2,3,5;0;N14;Z11;V1;Graduierte Paare und affine Hebungen;ANUPQ + PC
+45;4;3,3,2,5;0;N14;Z12;V1;Graduierte Paare und affine Hebungen;ANUPQ + K4
+46;4;3,3,3,4;808866;N14;Z12;V1;Graduierte Paare und affine Hebungen;ANUPQ + K4
+47;4;3,3,4,3;25769280;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+48;4;3,3,5,2;9292894;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+49;4;3,3,6,1;75052;N14;Z12;V1;Graduierte Paare und affine Hebungen;ANUPQ + K4
+50;4;3,4,2,4;0;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+51;4;3,4,3,3;144534476;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+52;4;3,4,4,2;308754591;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+53;4;3,4,5,1;60226856;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+54;4;3,5,2,3;173290368;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+55;4;3,5,3,2;1114209449;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+56;4;3,5,4,1;2540319702;N15;Z14;V3;Obere Kopplung vor dem Unterraum;Inzidenz j + Wort wj
+57;4;3,6,2,2;34673576;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+58;4;3,6,3,1;2534497310;N15;Z14;V3;Obere Kopplung vor dem Unterraum;Inzidenz j + Wort wj
+59;4;4,2,3,4;1060336;N14;Z12;V1;Graduierte Paare und affine Hebungen;ANUPQ + K4
+60;4;4,3,2,4;0;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+61;4;4,3,3,3;6767944962;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+62;4;4,3,4,2;91549876330;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+63;4;4,3,5,1;34111711566;N14;Z15;V3;Graduierte Paare und affine Hebungen;Inzidenz i + Inzidenz j + K4 + Wort gv
+64;4;4,4,2,3;868556547;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+65;4;4,4,3,2;1156858190509;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+66;4;4,4,4,1;1500199664035;N16;Z13;V3;Paarbahnen unter der vollen Elterngruppe und affine Hebungen;K4 + Wort gv
+67;4;4,5,2,2;11871078589;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+68;4;4,5,3,1;299333122748;N15;Z14;V3;Obere Kopplung vor dem Unterraum;Inzidenz j + Wort wj
+69;4;4,6,2,1;32400470537;N15;Z16;V3;Obere Kopplung vor dem Unterraum;Inzidenz i + Wort wi
+70;4;4,7,1,1;167832540;N17;Z17;V5;Zwei Schlussgeraden nach b4;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+71;4;5,2,3,3;150594832;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+72;4;5,3,2,3;2052155102;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+73;4;5,3,3,2;3368036085558;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+74;4;5,3,4,1;46336351752031;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+75;4;5,4,2,2;499707767104;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+76;4;5,4,3,1;32406169796755;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+77;4;5,5,2,1;4320659040583;N18;Z18;V3;Binäre Elternliste und volle Stabilisatorrechnung;Strom K4 + Wort wtb
+78;4;5,6,1,1;1106395750769;N17;Z17;V5;Zwei Schlussgeraden nach b4;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+79;4;6,2,3,2;64547034708;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+80;4;6,3,2,2;118944278432;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+81;4;6,3,3,1;1367683967448396;N14;Z13;V3;Graduierte Paare und affine Hebungen;K4 + Wort gv
+82;4;6,4,2,1;1262818121762417;N19;Z18;V3;Schnitt nach der Dimension von T und affine Hebungen;Strom K4 + Wort wtb
+83;4;6,5,1,1;24281759019524724;N17;Z17;V5;Zwei Schlussgeraden nach b4;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+84;4;7,2,2,2;14189455;N14;Z19;V6;Graduierte Paare und affine Hebungen;PC + Gegenweg N mit anderer Hebungszählung
+85;4;7,2,3,1;21838819900883;N14;Z20;V3;Graduierte Paare und affine Hebungen;K4 + Wort gw
+86;4;7,3,2,1;61999490931164;N20;Z13;V3;Zweiräume und affine Hebungen nach Stabilisatorexport;K4 + Wort gv
+87;4;7,4,1,1;371501259856253641;N17;Z17;V5;Zwei Schlussgeraden nach b4;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+88;4;8,2,2,1;81111519;N21;Z21;V3;Zwei Quadriken mit kleinem Träger und affine Hebungen;K4 Block + Wort Block
+89;4;8,3,1,1;161876068591322;N17;Z17;V5;Zwei Schlussgeraden nach b4;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+90;4;9,2,1,1;949690;N22;Z22;V5;Zwei Schlussgeraden mit e=2;Modul/Symp breit + Gegenweg N mit Markierungen und Möbiusinversion
+91;4;10,1,1,1;41;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+92;5;2,2,2,2,5;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+93;5;2,2,3,2,4;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+94;5;2,2,3,3,3;1784;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+95;5;2,2,3,4,2;1457;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+96;5;2,2,3,5,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+97;5;2,3,2,2,4;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+98;5;2,3,2,3,3;9996;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+99;5;2,3,3,2,3;84944;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+100;5;2,3,3,3,2;199513;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+101;5;2,3,3,4,1;13824;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+102;5;2,3,4,2,2;221896;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+103;5;2,3,4,3,1;127949;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+104;5;2,3,5,1,2;4880;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+105;5;2,3,5,2,1;18720;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+106;5;3,2,2,2,4;0;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+107;5;3,2,3,2,3;79672;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+108;5;3,2,3,3,2;198416;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+109;5;3,2,3,4,1;28636;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+110;5;3,3,2,2,3;748944;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+111;5;3,3,2,3,2;2789370;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+112;5;3,3,2,4,1;0;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+113;5;3,3,3,1,3;0;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+114;5;3,3,3,2,2;25427846;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+115;5;3,3,3,3,1;26585742;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+116;5;3,3,4,1,2;7031622;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+117;5;3,3,4,2,1;56146988;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+118;5;3,3,5,1,1;4020648;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+119;5;3,4,2,1,3;0;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+120;5;3,4,2,2,2;27067774;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+121;5;3,4,2,3,1;35376312;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+122;5;3,4,3,1,2;62190126;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+123;5;3,4,3,2,1;296599347;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+124;5;3,4,4,1,1;145412629;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+125;5;3,5,2,1,2;17485024;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+126;5;3,5,2,2,1;70053458;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+127;5;3,5,3,1,1;449559887;N23;Z25;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + Rahmen und PC-ANF
+128;5;3,6,2,1,1;18421454;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+129;5;4,2,2,2,3;301808;N23;Z23;V1;Graduierte Rahmen und drei Hebungsstufen;ANUPQ + K5
+130;5;4,2,3,2,2;12563802;N23;Z26;V1;Graduierte Rahmen und drei Hebungsstufen;K5 + ANUPQ
+131;5;4,2,3,3,1;3987480;N23;Z26;V1;Graduierte Rahmen und drei Hebungsstufen;K5 + ANUPQ
+132;5;4,3,2,1,3;0;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+133;5;4,3,2,2,2;80272028;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+134;5;4,3,2,3,1;107514708;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+135;5;4,3,3,1,2;320394880;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+136;5;4,3,3,2,1;5606816946;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+137;5;4,3,4,1,1;8037908235;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+138;5;4,4,2,1,2;178964584;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+139;5;4,4,2,2,1;2706034227;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+140;5;4,4,3,1,1;22289436288;N24;Z25;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + Rahmen und PC-ANF
+141;5;4,5,2,1,1;2682068481;N24;Z25;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + Rahmen und PC-ANF
+142;5;4,6,1,1,1;98341543;N25;Z27;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+143;5;5,2,2,2,2;34664867;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+144;5;5,2,3,1,2;195512144;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+145;5;5,2,3,2,1;456591669;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+146;5;5,3,2,1,2;249255608;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+147;5;5,3,2,2,1;1950731695;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+148;5;5,3,3,1,1;180607082691;N26;Z24;V2;Boolesche Polynome und Knotendecken für PC-Hebungen;K5 + PC-ANF
+149;5;5,4,2,1,1;86820980148;N26;Z25;V2;Boolesche Polynome und Knotendecken für PC-Hebungen;K5 + Rahmen und PC-ANF
+150;5;5,5,1,1,1;28949576847;N27;Z28;V4;Ketten mit Rang-zwei-Zeile und Interpolation;Modul/Achsen K5 + Achsensieb mit PC-ANF und Gegenweg N für Fall I
+151;5;6,2,2,1,2;2426932;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+152;5;6,2,2,2,1;5664377;N23;Z24;V2;Graduierte Rahmen und drei Hebungsstufen;K5 + PC-ANF
+153;5;6,2,3,1,1;49124733642;N26;Z24;V2;Boolesche Polynome und Knotendecken für PC-Hebungen;K5 + PC-ANF
+154;5;6,3,2,1,1;102301751406;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+155;5;6,4,1,1,1;5558273469182;N25;Z27;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+156;5;7,2,2,1,1;19626970;N24;Z24;V2;Graduierte Rahmen mit erweiterten Hebungsmasken;K5 + PC-ANF
+157;5;7,3,1,1,1;157701906554;N25;Z27;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+158;5;8,2,1,1,1;226230;N28;Z29;V5;Masken nach b4 und affine Kernwirkung;Block-PC + Gegenweg N mit Markierungen und Möbiusinversion
+159;5;9,1,1,1,1;36;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+160;6;2,2,2,1,2,4;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+161;6;2,2,2,2,2,3;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+162;6;2,2,2,2,3,2;716;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+163;6;2,2,2,2,4,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+164;6;2,2,3,1,2,3;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+165;6;2,2,3,2,2,2;6966;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+166;6;2,2,3,2,3,1;5676;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+167;6;2,2,3,3,2,1;13664;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+168;6;2,2,3,4,1,1;535;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+169;6;2,3,2,1,2,3;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+170;6;2,3,2,2,2,2;15020;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+171;6;2,3,2,2,3,1;12032;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+172;6;2,3,2,3,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+173;6;2,3,2,3,2,1;56107;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+174;6;2,3,3,1,2,2;43656;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+175;6;2,3,3,2,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+176;6;2,3,3,2,2,1;451691;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+177;6;2,3,3,3,1,1;111519;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+178;6;2,3,4,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+179;6;2,3,4,1,2,1;104381;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+180;6;2,3,4,2,1,1;133524;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+181;6;2,3,5,1,1,1;1680;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+182;6;3,2,2,1,2,3;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+183;6;3,2,2,2,2,2;108335;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+184;6;3,2,2,2,3,1;61088;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+185;6;3,2,3,1,2,2;184628;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+186;6;3,2,3,2,2,1;926159;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+187;6;3,2,3,3,1,1;194004;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+188;6;3,3,2,1,2,2;1672624;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+189;6;3,3,2,1,3,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+190;6;3,3,2,2,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+191;6;3,3,2,2,2,1;7066341;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+192;6;3,3,2,3,1,1;1514594;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+193;6;3,3,3,1,1,2;2792;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+194;6;3,3,3,1,2,1;15455656;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+195;6;3,3,3,2,1,1;32076940;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+196;6;3,3,4,1,1,1;10850524;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+197;6;3,4,2,1,2,1;7707524;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+198;6;3,4,2,2,1,1;15397771;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+199;6;3,4,3,1,1,1;44489712;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+200;6;3,5,2,1,1,1;9312491;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+201;6;3,6,1,1,1,1;12500;N29;Z31;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+202;6;4,2,2,1,2,2;1174224;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+203;6;4,2,2,2,2,1;7730106;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+204;6;4,2,3,1,2,1;16929312;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+205;6;4,2,3,2,1,1;11876590;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+206;6;4,3,2,1,2,1;59436568;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+207;6;4,3,2,2,1,1;134232035;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+208;6;4,3,3,1,1,1;1416487207;N30;Z32;V6;Stabilisatorkette und simultane Hebungen;PC-ANF + Gegenweg N mit anderer Hebungszählung
+209;6;4,4,2,1,1,1;441551139;N30;Z32;V6;Stabilisatorkette und simultane Hebungen;PC-ANF + Gegenweg N mit anderer Hebungszählung
+210;6;4,5,1,1,1,1;14310988;N29;Z31;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+211;6;5,2,2,1,2,1;7701608;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+212;6;5,2,2,2,1,1;3920845;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+213;6;5,2,3,1,1,1;1087863805;N31;Z33;V9;Symbolische PC-Gleichungen und Stabilisatorkette nach Konjugationsklassen;PC-ANF + Paarwirkung und Linkssammlung
+214;6;5,3,2,1,1,1;1985178694;N30;Z32;V6;Stabilisatorkette und simultane Hebungen;PC-ANF + Gegenweg N mit anderer Hebungszählung
+215;6;5,4,1,1,1,1;549101567;N29;Z31;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+216;6;6,2,2,1,1,1;27515344;N32;Z32;V6;PC-Hebungen mit gleichzeitiger Prüfung der nächsten Stufe;PC-ANF + Gegenweg N mit anderer Hebungszählung
+217;6;6,3,1,1,1,1;317590104;N29;Z31;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+218;6;7,2,1,1,1,1;54952;N29;Z31;V4;Ketten mit Rang-zwei-Zeile und zyklischem Fall;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+219;6;8,1,1,1,1,1;32;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+220;7;2,2,2,1,2,2,2;1384;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+221;7;2,2,2,1,2,3,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+222;7;2,2,2,2,2,1,2;1732;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+223;7;2,2,2,2,2,2,1;5369;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+224;7;2,2,2,2,3,1,1;1614;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+225;7;2,2,3,1,2,1,2;5312;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+226;7;2,2,3,1,2,2,1;7256;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+227;7;2,2,3,2,1,1,2;6308;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+228;7;2,2,3,2,2,1,1;28618;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+229;7;2,2,3,3,1,1,1;6092;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+230;7;2,3,2,1,2,1,2;9572;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+231;7;2,3,2,1,2,2,1;8308;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+232;7;2,3,2,2,1,1,2;5492;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+233;7;2,3,2,2,1,2,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+234;7;2,3,2,2,2,1,1;39395;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+235;7;2,3,2,3,1,1,1;7476;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+236;7;2,3,3,1,1,1,2;22048;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+237;7;2,3,3,1,1,2,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+238;7;2,3,3,1,2,1,1;81384;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+239;7;2,3,3,2,1,1,1;98275;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+240;7;2,3,4,1,1,1,1;13926;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+241;7;3,2,2,1,2,1,2;55104;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+242;7;3,2,2,1,2,2,1;81916;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+243;7;3,2,2,2,1,1,2;25760;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+244;7;3,2,2,2,2,1,1;187495;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+245;7;3,2,3,1,1,1,2;55260;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+246;7;3,2,3,1,2,1,1;288796;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+247;7;3,2,3,2,1,1,1;259393;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+248;7;3,3,2,1,1,1,2;113538;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+249;7;3,3,2,1,2,1,1;983630;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+250;7;3,3,2,2,1,1,1;876802;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+251;7;3,3,3,1,1,1,1;2317035;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+252;7;3,4,2,1,1,1,1;1317260;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+253;7;3,5,1,1,1,1,1;25427;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+254;7;4,2,2,1,1,1,2;63772;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+255;7;4,2,2,1,2,1,1;465850;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+256;7;4,2,2,2,1,1,1;256418;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+257;7;4,2,3,1,1,1,1;1205318;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+258;7;4,3,2,1,1,1,1;4010696;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+259;7;4,4,1,1,1,1,1;669917;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+260;7;5,2,2,1,1,1,1;282767;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+261;7;5,3,1,1,1,1,1;1372075;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+262;7;6,2,1,1,1,1,1;12401;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+263;7;7,1,1,1,1,1,1;27;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+264;8;2,2,2,1,1,1,2,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+265;8;2,2,2,1,2,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+266;8;2,2,2,1,2,1,2,1;2161;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+267;8;2,2,2,1,2,2,1,1;3894;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+268;8;2,2,2,2,1,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+269;8;2,2,2,2,1,1,2,1;1360;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+270;8;2,2,2,2,2,1,1,1;6998;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+271;8;2,2,3,1,1,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+272;8;2,2,3,1,1,1,2,1;6192;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+273;8;2,2,3,1,2,1,1,1;7896;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+274;8;2,2,3,2,1,1,1,1;10424;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+275;8;2,3,2,1,1,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+276;8;2,3,2,1,1,1,2,1;4512;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+277;8;2,3,2,1,2,1,1,1;12908;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+278;8;2,3,2,2,1,1,1,1;13419;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+279;8;2,3,3,1,1,1,1,1;22100;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+280;8;3,2,2,1,1,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+281;8;3,2,2,1,1,1,2,1;24032;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+282;8;3,2,2,1,2,1,1,1;122352;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+283;8;3,2,2,2,1,1,1,1;68259;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+284;8;3,2,3,1,1,1,1,1;89636;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+285;8;3,3,2,1,1,1,1,1;299620;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+286;8;3,4,1,1,1,1,1,1;15663;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+287;8;4,2,2,1,1,1,1,1;128422;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+288;8;4,3,1,1,1,1,1,1;54861;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+289;8;5,2,1,1,1,1,1,1;3735;N13;Z30;V2;PC-Hebungen nach Gewichtsabstand;PC + PC-ANF
+290;8;6,1,1,1,1,1,1,1;23;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+291;9;2,2,2,1,1,1,1,1,2;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+292;9;2,2,2,1,1,1,1,2,1;0;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+293;9;2,2,2,1,1,1,2,1,1;1280;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+294;9;2,2,2,1,2,1,1,1,1;4079;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+295;9;2,2,2,2,1,1,1,1,1;4106;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+296;9;2,2,3,1,1,1,1,1,1;2844;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+297;9;2,3,2,1,1,1,1,1,1;4424;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+298;9;3,2,2,1,1,1,1,1,1;13037;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+299;9;3,3,1,1,1,1,1,1,1;1999;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+300;9;4,2,1,1,1,1,1,1,1;766;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+301;9;5,1,1,1,1,1,1,1,1;18;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+302;10;2,2,2,1,1,1,1,1,1,1;1817;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+303;10;2,3,1,1,1,1,1,1,1,1;66;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+304;10;3,2,1,1,1,1,1,1,1,1;279;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+305;10;4,1,1,1,1,1,1,1,1,1;14;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+306;11;2,2,1,1,1,1,1,1,1,1,1;31;N13;Z11;V1;PC-Hebungen nach Gewichtsabstand;ANUPQ + PC
+307;11;3,1,1,1,1,1,1,1,1,1,1;9;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+308;12;2,1,1,1,1,1,1,1,1,1,1,1;5;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern
+309;13;1,1,1,1,1,1,1,1,1,1,1,1,1;1;N12;Z10;V0;zyklische Frattinigruppe b1;Burnside auf alternierenden Formen und ungeordneten Blättern

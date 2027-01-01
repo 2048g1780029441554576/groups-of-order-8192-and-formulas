@@ -1,0 +1,310 @@
+n;Teil;Profil;Anzahl;Status;Weg
+13;A;13;1;vorläufig;elementarabelsch
+13;A;4,9;6;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;5,8;24674377387;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;6,7;54009982733758438888;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;7,6;113273954569530512246206580;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;8,5;28657008162920388436021790038;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;9,4;108658681134853323304228384;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;10,3;762683976225945991;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;11,2;43637;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;12,1;18;vorläufig;Frobenius-Bahnen und Birkhoff
+13;A;3,3,7;0;vorläufig;duale Fahnenmomente
+13;A;3,4,6;490939;vorläufig;duale Fahnenmomente
+13;A;3,5,5;768003530;vorläufig;duale Fahnenmomente
+13;A;3,6,4;21257073135;vorläufig;duale Fahnenmomente
+13;A;4,3,6;282567008;vorläufig;Fahnen und kleine Fixräume
+13;A;4,4,5;105104776422;vorläufig;Fahnen und kleine Fixräume
+13;A;4,5,4;535370901788;vorläufig;Fahnen und kleine Fixräume
+13;A;4,6,3;456674630595;vorläufig;duale Fahnenmomente
+13;A;4,7,2;86461084766;vorläufig;duale Fahnenmomente
+13;A;4,8,1;9636254;vorläufig;A6 Träger und Oberräume 256 Bit + duale Fahnenmomente
+13;A;5,3,5;24304974215838;vorläufig;Quadrattafeln mit bewegten Räumen
+13;A;5,4,4;75014953522952;vorläufig;Quadrattafeln mit bewegten Räumen
+13;A;5,5,3;47719155213864;vorläufig;Hyperebenenschnitt und affine Fixpunkte
+13;A;5,6,2;17721985381335;vorläufig;Gemeinsame Summation von Kopplungen und Oberräumen
+13;A;5,7,1;6419858554937;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;6,3,4;4446973065974955;vorläufig;Quadrattafeln mit bewegten Räumen
+13;A;6,4,3;424513291222757329;vorläufig;Hyperebenenschnitt und affine Fixpunkte
+13;A;6,5,2;1476315222558824555;vorläufig;Gemeinsame Summation von Kopplungen und Oberräumen
+13;A;6,6,1;25618146034164941353;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;7,3,3;2561447142224819416;vorläufig;Hyperebenenschnitt und affine Fixpunkte
+13;A;7,4,2;41909944374100741939;vorläufig;Kopplungstypen mit zwei Zeilen
+13;A;7,5,1;207696837956762095839611;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;8,2,3;321845066808936;vorläufig;Träger von zwei Quadriken
+13;A;8,3,2;31082425235842347;vorläufig;Kopplungstypen mit zwei Zeilen
+13;A;8,4,1;98515109344198756891861;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;9,2,2;111603327;vorläufig;Träger von zwei Quadriken
+13;A;9,3,1;332070563614782890;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;10,2,1;3934877;vorläufig;A6 Träger und Oberräume 256 Bit
+13;A;11,1,1;45;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,3,6;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,5;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,4;3857;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,5,3;16711;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,5;0;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,3,2,5;0;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,3,3,4;808866;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,3,4,3;25769280;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,3,5,2;9292894;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,3,6,1;75052;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,4,2,4;0;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,4,3,3;144534476;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,4,4,2;308754591;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,4,5,1;60226856;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,5,2,3;173290368;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,5,3,2;1114209449;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,5,4,1;2540319702;vorläufig;Obere Kopplung vor dem Unterraum
+13;A;3,6,2,2;34673576;vorläufig;Graduierte Paare und affine Hebungen
+13;A;3,6,3,1;2534497310;vorläufig;Obere Kopplung vor dem Unterraum
+13;A;4,2,3,4;1060336;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,3,2,4;0;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,3,3,3;6767944962;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,3,4,2;91549876330;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,3,5,1;34111711566;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,4,2,3;868556547;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,4,3,2;1156858190509;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,4,4,1;1500199664035;vorläufig;Paarbahnen unter der vollen Elterngruppe und affine Hebungen
+13;A;4,5,2,2;11871078589;vorläufig;Graduierte Paare und affine Hebungen
+13;A;4,5,3,1;299333122748;vorläufig;Obere Kopplung vor dem Unterraum
+13;A;4,6,2,1;32400470537;vorläufig;Obere Kopplung vor dem Unterraum
+13;A;4,7,1,1;167832540;vorläufig;Zwei Schlussgeraden nach b4
+13;A;5,2,3,3;150594832;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,3,2,3;2052155102;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,3,3,2;3368036085558;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,3,4,1;46336351752031;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,4,2,2;499707767104;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,4,3,1;32406169796755;vorläufig;Graduierte Paare und affine Hebungen
+13;A;5,5,2,1;4320659040583;vorläufig;Binäre Elternliste und volle Stabilisatorrechnung
+13;A;5,6,1,1;1106395750769;vorläufig;Zwei Schlussgeraden nach b4
+13;A;6,2,3,2;64547034708;vorläufig;Graduierte Paare und affine Hebungen
+13;A;6,3,2,2;118944278432;vorläufig;Graduierte Paare und affine Hebungen
+13;A;6,3,3,1;1367683967448396;vorläufig;Graduierte Paare und affine Hebungen
+13;A;6,4,2,1;1262818121762417;vorläufig;Schnitt nach der Dimension von T und affine Hebungen
+13;A;6,5,1,1;24281759019524724;vorläufig;Zwei Schlussgeraden nach b4
+13;A;7,2,2,2;14189455;vorläufig;Graduierte Paare und affine Hebungen
+13;A;7,2,3,1;21838819900883;vorläufig;Graduierte Paare und affine Hebungen
+13;A;7,3,2,1;61999490931164;vorläufig;Zweiräume und affine Hebungen nach Stabilisatorexport
+13;A;7,4,1,1;371501259856253641;vorläufig;Zwei Schlussgeraden nach b4
+13;A;8,2,2,1;81111519;vorläufig;Zwei Quadriken mit kleinem Träger und affine Hebungen
+13;A;8,3,1,1;161876068591322;vorläufig;Zwei Schlussgeraden nach b4
+13;A;9,2,1,1;949690;vorläufig;Zwei Schlussgeraden mit e=2
+13;A;10,1,1,1;41;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,2,5;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,4;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,3,3;1784;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,4,2;1457;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,5,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,4;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,3,3;9996;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,2,3;84944;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,3,2;199513;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,4,1;13824;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,2,2;221896;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,3,1;127949;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,5,1,2;4880;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,5,2,1;18720;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,4;0;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,2,3,2,3;79672;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,2,3,3,2;198416;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,2,3,4,1;28636;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,2,2,3;748944;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,2,3,2;2789370;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,2,4,1;0;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,3,1,3;0;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,3,2,2;25427846;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,3,3,1;26585742;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,4,1,2;7031622;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,4,2,1;56146988;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,3,5,1,1;4020648;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,2,1,3;0;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,2,2,2;27067774;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,2,3,1;35376312;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,3,1,2;62190126;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,3,2,1;296599347;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,4,4,1,1;145412629;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,5,2,1,2;17485024;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,5,2,2,1;70053458;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,5,3,1,1;449559887;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;3,6,2,1,1;18421454;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;4,2,2,2,3;301808;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,2,3,2,2;12563802;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,2,3,3,1;3987480;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,2,1,3;0;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,2,2,2;80272028;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,2,3,1;107514708;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,3,1,2;320394880;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,3,2,1;5606816946;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,3,4,1,1;8037908235;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;4,4,2,1,2;178964584;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,4,2,2,1;2706034227;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;4,4,3,1,1;22289436288;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;4,5,2,1,1;2682068481;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;4,6,1,1,1;98341543;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport
+13;A;5,2,2,2,2;34664867;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;5,2,3,1,2;195512144;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;5,2,3,2,1;456591669;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;5,3,2,1,2;249255608;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;5,3,2,2,1;1950731695;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;5,3,3,1,1;180607082691;vorläufig;Boolesche Polynome und Knotendecken für PC-Hebungen
+13;A;5,4,2,1,1;86820980148;vorläufig;Boolesche Polynome und Knotendecken für PC-Hebungen
+13;A;5,5,1,1,1;28949576847;vorläufig;Ketten mit Rang-zwei-Zeile und Interpolation
+13;A;6,2,2,1,2;2426932;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;6,2,2,2,1;5664377;vorläufig;Graduierte Rahmen und drei Hebungsstufen
+13;A;6,2,3,1,1;49124733642;vorläufig;Boolesche Polynome und Knotendecken für PC-Hebungen
+13;A;6,3,2,1,1;102301751406;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;6,4,1,1,1;5558273469182;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport
+13;A;7,2,2,1,1;19626970;vorläufig;Graduierte Rahmen mit erweiterten Hebungsmasken
+13;A;7,3,1,1,1;157701906554;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall mit Stabilisatorexport
+13;A;8,2,1,1,1;226230;vorläufig;Masken nach b4 und affine Kernwirkung
+13;A;9,1,1,1,1;36;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,1,2,4;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,2,3;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,3,2;716;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,4,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,2,3;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,2,2;6966;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,3,1;5676;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,3,2,1;13664;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,4,1,1;535;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,2,3;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,2,2;15020;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,3,1;12032;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,3,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,3,2,1;56107;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,1,2,2;43656;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,2,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,2,2,1;451691;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,3,1,1;111519;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,1,2,1;104381;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,2,1,1;133524;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,5,1,1,1;1680;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,2,3;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,2,2;108335;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,3,1;61088;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,1,2,2;184628;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,2,2,1;926159;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,3,1,1;194004;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,1,2,2;1672624;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,1,3,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,2,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,2,2,1;7066341;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,3,1,1;1514594;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,3,1,1,2;2792;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,3,1,2,1;15455656;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,3,2,1,1;32076940;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,4,1,1,1;10850524;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,4,2,1,2,1;7707524;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,4,2,2,1,1;15397771;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,4,3,1,1,1;44489712;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,5,2,1,1,1;9312491;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,6,1,1,1,1;12500;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall
+13;A;4,2,2,1,2,2;1174224;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,2,2,2,1;7730106;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,3,1,2,1;16929312;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,3,2,1,1;11876590;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,3,2,1,2,1;59436568;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,3,2,2,1,1;134232035;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,3,3,1,1,1;1416487207;vorläufig;Stabilisatorkette und simultane Hebungen
+13;A;4,4,2,1,1,1;441551139;vorläufig;Stabilisatorkette und simultane Hebungen
+13;A;4,5,1,1,1,1;14310988;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall
+13;A;5,2,2,1,2,1;7701608;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,2,2,2,1,1;3920845;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,2,3,1,1,1;1087863805;vorläufig;Symbolische PC-Gleichungen und Stabilisatorkette nach Konjugationsklassen
+13;A;5,3,2,1,1,1;1985178694;vorläufig;Stabilisatorkette und simultane Hebungen
+13;A;5,4,1,1,1,1;549101567;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall
+13;A;6,2,2,1,1,1;27515344;vorläufig;PC-Hebungen mit gleichzeitiger Prüfung der nächsten Stufe
+13;A;6,3,1,1,1,1;317590104;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall
+13;A;7,2,1,1,1,1;54952;vorläufig;Ketten mit Rang-zwei-Zeile und zyklischem Fall
+13;A;8,1,1,1,1,1;32;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,1,2,2,2;1384;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,2,3,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,2,1,2;1732;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,2,2,1;5369;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,3,1,1;1614;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,2,1,2;5312;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,2,2,1;7256;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,1,1,2;6308;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,2,1,1;28618;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,3,1,1,1;6092;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,2,1,2;9572;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,2,2,1;8308;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,1,1,2;5492;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,1,2,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,2,1,1;39395;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,3,1,1,1;7476;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,1,1,1,2;22048;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,1,1,2,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,1,2,1,1;81384;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,2,1,1,1;98275;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,4,1,1,1,1;13926;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,2,1,2;55104;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,2,2,1;81916;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,1,1,2;25760;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,2,1,1;187495;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,1,1,1,2;55260;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,1,2,1,1;288796;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,2,1,1,1;259393;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,1,1,1,2;113538;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,1,2,1,1;983630;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,2,1,1,1;876802;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,3,1,1,1,1;2317035;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,4,2,1,1,1,1;1317260;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,5,1,1,1,1,1;25427;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,2,1,1,1,2;63772;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,2,1,2,1,1;465850;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,2,2,1,1,1;256418;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,3,1,1,1,1;1205318;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,3,2,1,1,1,1;4010696;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,4,1,1,1,1,1;669917;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,2,2,1,1,1,1;282767;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,3,1,1,1,1,1;1372075;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;6,2,1,1,1,1,1;12401;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;7,1,1,1,1,1,1;27;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,1,1,1,2,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,2,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,2,1,2,1;2161;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,2,2,1,1;3894;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,1,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,1,1,2,1;1360;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,2,1,1,1;6998;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,1,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,1,1,2,1;6192;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,2,1,1,1;7896;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,2,1,1,1,1;10424;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,1,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,1,1,2,1;4512;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,2,1,1,1;12908;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,2,1,1,1,1;13419;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,3,1,1,1,1,1;22100;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,1,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,1,1,2,1;24032;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,2,1,1,1;122352;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,2,1,1,1,1;68259;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,3,1,1,1,1,1;89636;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,2,1,1,1,1,1;299620;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,4,1,1,1,1,1,1;15663;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,2,1,1,1,1,1;128422;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,3,1,1,1,1,1,1;54861;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,2,1,1,1,1,1,1;3735;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;6,1,1,1,1,1,1,1;23;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,1,1,1,1,1,2;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,1,1,1,2,1;0;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,1,1,2,1,1;1280;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,1,2,1,1,1,1;4079;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,2,2,1,1,1,1,1;4106;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,2,3,1,1,1,1,1,1;2844;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,2,1,1,1,1,1,1;4424;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,2,1,1,1,1,1,1;13037;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,3,1,1,1,1,1,1,1;1999;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,2,1,1,1,1,1,1,1;766;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;5,1,1,1,1,1,1,1,1;18;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,2,1,1,1,1,1,1,1;1817;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;2,3,1,1,1,1,1,1,1,1;66;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,2,1,1,1,1,1,1,1,1;279;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;4,1,1,1,1,1,1,1,1,1;14;vorläufig;zyklische Frattinigruppe b1
+13;A;2,2,1,1,1,1,1,1,1,1,1;31;vorläufig;PC-Hebungen nach Gewichtsabstand
+13;A;3,1,1,1,1,1,1,1,1,1,1;9;vorläufig;zyklische Frattinigruppe b1
+13;A;2,1,1,1,1,1,1,1,1,1,1,1;5;vorläufig;zyklische Frattinigruppe b1
+13;A;1,1,1,1,1,1,1,1,1,1,1,1,1;1;vorläufig;zyklische Frattinigruppe b1

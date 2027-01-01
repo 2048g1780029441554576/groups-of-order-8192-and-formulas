@@ -1,0 +1,310 @@
+n;Teil;Profil;Anzahl;Status;Weg
+13;A;13;1;bestätigt;Eindeutigkeit der elementarabelschen Gruppe
+13;A;4,9;6;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;5,8;24674377387;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;6,7;54009982733758438888;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;7,6;113273954569530512246206580;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;8,5;28657008162920388436021790038;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;9,4;108658681134853323304228384;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;10,3;762683976225945991;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;11,2;43637;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;12,1;18;bestätigt;Einbettungen über Sockelbilder in den Quadrikenraum
+13;A;3,3,7;0;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;3,4,6;490939;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;3,5,5;768003530;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;3,6,4;21257073135;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;4,3,6;282567008;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;4,4,5;105104776422;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;4,5,4;535370901788;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;4,6,3;456674630595;bestätigt;Eigene duale GL4-Bahnen und PC-Fixpunkte
+13;A;4,7,2;86461084766;bestätigt;Eigene duale GL4-Bahnen und PC-Fixpunkte
+13;A;4,8,1;9636254;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;5,3,5;24304974215838;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;5,4,4;75014953522952;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;5,5,3;47719155213864;bestätigt;Strom K3 + Gegenweg N mit Hyperebenenschnitt
+13;A;5,6,2;17721985381335;bestätigt;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+13;A;5,7,1;6419858554937;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;6,3,4;4446973065974955;bestätigt;PC über Vorstufen mit direkter, dualer oder Graphrechnung
+13;A;6,4,3;424513291222757329;bestätigt;Strom K3 + Gegenweg N mit Hyperebenenschnitt
+13;A;6,5,2;1476315222558824555;bestätigt;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+13;A;6,6,1;25618146034164941353;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;7,3,3;2561447142224819416;bestätigt;Graphen K3 + Gegenweg N mit Hyperebenenschnitt
+13;A;7,4,2;41909944374100741939;bestätigt;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+13;A;7,5,1;207696837956762095839611;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;8,2,3;321845066808936;bestätigt;Doppelte Inzidenzzählung und PC-Rechnung über reduzierte Vorstufen
+13;A;8,3,2;31082425235842347;bestätigt;Oberräume + Gegenweg N mit Wortversatz und getrennter Ergänzung
+13;A;8,4,1;98515109344198756891861;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;9,2,2;111603327;bestätigt;Doppelte Inzidenzzählung und PC-Rechnung über reduzierte Vorstufen
+13;A;9,3,1;332070563614782890;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;10,2,1;3934877;bestätigt;Rangmomente und Höhen der Funktionale mit Hom-Differenz
+13;A;11,1,1;45;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,3,6;0;bestätigt;ANUPQ + PC
+13;A;2,3,3,5;0;bestätigt;ANUPQ + PC
+13;A;2,3,4,4;3857;bestätigt;ANUPQ + PC
+13;A;2,3,5,3;16711;bestätigt;ANUPQ + PC
+13;A;3,2,3,5;0;bestätigt;ANUPQ + PC
+13;A;3,3,2,5;0;bestätigt;ANUPQ + K4
+13;A;3,3,3,4;808866;bestätigt;ANUPQ + K4
+13;A;3,3,4,3;25769280;bestätigt;K4 + Wort gv
+13;A;3,3,5,2;9292894;bestätigt;K4 + Wort gv
+13;A;3,3,6,1;75052;bestätigt;ANUPQ + K4
+13;A;3,4,2,4;0;bestätigt;K4 + Wort gv
+13;A;3,4,3,3;144534476;bestätigt;K4 + Wort gv
+13;A;3,4,4,2;308754591;bestätigt;K4 + Wort gv
+13;A;3,4,5,1;60226856;bestätigt;K4 + Wort gv
+13;A;3,5,2,3;173290368;bestätigt;K4 + Wort gv
+13;A;3,5,3,2;1114209449;bestätigt;K4 + Wort gv
+13;A;3,5,4,1;2540319702;bestätigt;Inzidenz j + Wort wj
+13;A;3,6,2,2;34673576;bestätigt;K4 + Wort gv
+13;A;3,6,3,1;2534497310;bestätigt;Inzidenz j + Wort wj
+13;A;4,2,3,4;1060336;bestätigt;ANUPQ + K4
+13;A;4,3,2,4;0;bestätigt;K4 + Wort gv
+13;A;4,3,3,3;6767944962;bestätigt;K4 + Wort gv
+13;A;4,3,4,2;91549876330;bestätigt;K4 + Wort gv
+13;A;4,3,5,1;34111711566;bestätigt;Inzidenz i + Inzidenz j + K4 + Wort gv
+13;A;4,4,2,3;868556547;bestätigt;K4 + Wort gv
+13;A;4,4,3,2;1156858190509;bestätigt;K4 + Wort gv
+13;A;4,4,4,1;1500199664035;bestätigt;K4 + Wort gv
+13;A;4,5,2,2;11871078589;bestätigt;K4 + Wort gv
+13;A;4,5,3,1;299333122748;bestätigt;Inzidenz j + Wort wj
+13;A;4,6,2,1;32400470537;bestätigt;Inzidenz i + Wort wi
+13;A;4,7,1,1;167832540;bestätigt;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;5,2,3,3;150594832;bestätigt;K4 + Wort gv
+13;A;5,3,2,3;2052155102;bestätigt;K4 + Wort gv
+13;A;5,3,3,2;3368036085558;bestätigt;K4 + Wort gv
+13;A;5,3,4,1;46336351752031;bestätigt;K4 + Wort gv
+13;A;5,4,2,2;499707767104;bestätigt;K4 + Wort gv
+13;A;5,4,3,1;32406169796755;bestätigt;K4 + Wort gv
+13;A;5,5,2,1;4320659040583;bestätigt;Strom K4 + Wort wtb
+13;A;5,6,1,1;1106395750769;bestätigt;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;6,2,3,2;64547034708;bestätigt;K4 + Wort gv
+13;A;6,3,2,2;118944278432;bestätigt;K4 + Wort gv
+13;A;6,3,3,1;1367683967448396;bestätigt;K4 + Wort gv
+13;A;6,4,2,1;1262818121762417;bestätigt;Strom K4 + Wort wtb
+13;A;6,5,1,1;24281759019524724;bestätigt;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;7,2,2,2;14189455;bestätigt;PC + Gegenweg N mit anderer Hebungszählung
+13;A;7,2,3,1;21838819900883;bestätigt;K4 + Wort gw
+13;A;7,3,2,1;61999490931164;bestätigt;K4 + Wort gv
+13;A;7,4,1,1;371501259856253641;bestätigt;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;8,2,2,1;81111519;bestätigt;K4 Block + Wort Block
+13;A;8,3,1,1;161876068591322;bestätigt;Modul/Symp + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;9,2,1,1;949690;bestätigt;Modul/Symp breit + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;10,1,1,1;41;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,2,5;0;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,4;0;bestätigt;ANUPQ + PC
+13;A;2,2,3,3,3;1784;bestätigt;ANUPQ + PC
+13;A;2,2,3,4,2;1457;bestätigt;ANUPQ + PC
+13;A;2,2,3,5,1;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,4;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,3,3;9996;bestätigt;ANUPQ + PC
+13;A;2,3,3,2,3;84944;bestätigt;ANUPQ + PC
+13;A;2,3,3,3,2;199513;bestätigt;ANUPQ + PC
+13;A;2,3,3,4,1;13824;bestätigt;ANUPQ + PC
+13;A;2,3,4,2,2;221896;bestätigt;ANUPQ + PC
+13;A;2,3,4,3,1;127949;bestätigt;ANUPQ + PC
+13;A;2,3,5,1,2;4880;bestätigt;ANUPQ + PC
+13;A;2,3,5,2,1;18720;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,4;0;bestätigt;ANUPQ + K5
+13;A;3,2,3,2,3;79672;bestätigt;ANUPQ + K5
+13;A;3,2,3,3,2;198416;bestätigt;ANUPQ + K5
+13;A;3,2,3,4,1;28636;bestätigt;ANUPQ + K5
+13;A;3,3,2,2,3;748944;bestätigt;K5 + PC-ANF
+13;A;3,3,2,3,2;2789370;bestätigt;K5 + PC-ANF
+13;A;3,3,2,4,1;0;bestätigt;ANUPQ + K5
+13;A;3,3,3,1,3;0;bestätigt;ANUPQ + K5
+13;A;3,3,3,2,2;25427846;bestätigt;K5 + PC-ANF
+13;A;3,3,3,3,1;26585742;bestätigt;K5 + PC-ANF
+13;A;3,3,4,1,2;7031622;bestätigt;K5 + PC-ANF
+13;A;3,3,4,2,1;56146988;bestätigt;K5 + PC-ANF
+13;A;3,3,5,1,1;4020648;bestätigt;K5 + PC-ANF
+13;A;3,4,2,1,3;0;bestätigt;K5 + PC-ANF
+13;A;3,4,2,2,2;27067774;bestätigt;K5 + PC-ANF
+13;A;3,4,2,3,1;35376312;bestätigt;K5 + PC-ANF
+13;A;3,4,3,1,2;62190126;bestätigt;K5 + PC-ANF
+13;A;3,4,3,2,1;296599347;bestätigt;K5 + PC-ANF
+13;A;3,4,4,1,1;145412629;bestätigt;K5 + PC-ANF
+13;A;3,5,2,1,2;17485024;bestätigt;K5 + PC-ANF
+13;A;3,5,2,2,1;70053458;bestätigt;K5 + PC-ANF
+13;A;3,5,3,1,1;449559887;bestätigt;K5 + Rahmen und PC-ANF
+13;A;3,6,2,1,1;18421454;bestätigt;K5 + PC-ANF
+13;A;4,2,2,2,3;301808;bestätigt;ANUPQ + K5
+13;A;4,2,3,2,2;12563802;bestätigt;K5 + ANUPQ
+13;A;4,2,3,3,1;3987480;bestätigt;K5 + ANUPQ
+13;A;4,3,2,1,3;0;bestätigt;K5 + PC-ANF
+13;A;4,3,2,2,2;80272028;bestätigt;K5 + PC-ANF
+13;A;4,3,2,3,1;107514708;bestätigt;K5 + PC-ANF
+13;A;4,3,3,1,2;320394880;bestätigt;K5 + PC-ANF
+13;A;4,3,3,2,1;5606816946;bestätigt;K5 + PC-ANF
+13;A;4,3,4,1,1;8037908235;bestätigt;K5 + PC-ANF
+13;A;4,4,2,1,2;178964584;bestätigt;K5 + PC-ANF
+13;A;4,4,2,2,1;2706034227;bestätigt;K5 + PC-ANF
+13;A;4,4,3,1,1;22289436288;bestätigt;K5 + Rahmen und PC-ANF
+13;A;4,5,2,1,1;2682068481;bestätigt;K5 + Rahmen und PC-ANF
+13;A;4,6,1,1,1;98341543;bestätigt;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;5,2,2,2,2;34664867;bestätigt;K5 + PC-ANF
+13;A;5,2,3,1,2;195512144;bestätigt;K5 + PC-ANF
+13;A;5,2,3,2,1;456591669;bestätigt;K5 + PC-ANF
+13;A;5,3,2,1,2;249255608;bestätigt;K5 + PC-ANF
+13;A;5,3,2,2,1;1950731695;bestätigt;K5 + PC-ANF
+13;A;5,3,3,1,1;180607082691;bestätigt;K5 + PC-ANF
+13;A;5,4,2,1,1;86820980148;bestätigt;K5 + Rahmen und PC-ANF
+13;A;5,5,1,1,1;28949576847;bestätigt;Modul/Achsen K5 + Achsensieb mit PC-ANF und Gegenweg N für Fall I
+13;A;6,2,2,1,2;2426932;bestätigt;K5 + PC-ANF
+13;A;6,2,2,2,1;5664377;bestätigt;K5 + PC-ANF
+13;A;6,2,3,1,1;49124733642;bestätigt;K5 + PC-ANF
+13;A;6,3,2,1,1;102301751406;bestätigt;K5 + PC-ANF
+13;A;6,4,1,1,1;5558273469182;bestätigt;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;7,2,2,1,1;19626970;bestätigt;K5 + PC-ANF
+13;A;7,3,1,1,1;157701906554;bestätigt;Modul/Achsen K5 + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;8,2,1,1,1;226230;bestätigt;Block-PC + Gegenweg N mit Markierungen und Möbiusinversion
+13;A;9,1,1,1,1;36;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,1,2,4;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,2,3;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,3,2;716;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,4,1;0;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,2,3;0;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,2,2;6966;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,3,1;5676;bestätigt;ANUPQ + PC
+13;A;2,2,3,3,2,1;13664;bestätigt;ANUPQ + PC
+13;A;2,2,3,4,1,1;535;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,2,3;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,2,2;15020;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,3,1;12032;bestätigt;ANUPQ + PC
+13;A;2,3,2,3,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,3,2,1;56107;bestätigt;ANUPQ + PC
+13;A;2,3,3,1,2,2;43656;bestätigt;ANUPQ + PC
+13;A;2,3,3,2,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,3,3,2,2,1;451691;bestätigt;ANUPQ + PC
+13;A;2,3,3,3,1,1;111519;bestätigt;ANUPQ + PC
+13;A;2,3,4,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,3,4,1,2,1;104381;bestätigt;ANUPQ + PC
+13;A;2,3,4,2,1,1;133524;bestätigt;ANUPQ + PC
+13;A;2,3,5,1,1,1;1680;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,2,3;0;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,2,2;108335;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,3,1;61088;bestätigt;ANUPQ + PC
+13;A;3,2,3,1,2,2;184628;bestätigt;ANUPQ + PC
+13;A;3,2,3,2,2,1;926159;bestätigt;ANUPQ + PC
+13;A;3,2,3,3,1,1;194004;bestätigt;ANUPQ + PC
+13;A;3,3,2,1,2,2;1672624;bestätigt;PC + PC-ANF
+13;A;3,3,2,1,3,1;0;bestätigt;ANUPQ + PC
+13;A;3,3,2,2,1,2;0;bestätigt;ANUPQ + PC
+13;A;3,3,2,2,2,1;7066341;bestätigt;PC + PC-ANF
+13;A;3,3,2,3,1,1;1514594;bestätigt;PC + PC-ANF
+13;A;3,3,3,1,1,2;2792;bestätigt;ANUPQ + PC
+13;A;3,3,3,1,2,1;15455656;bestätigt;PC + PC-ANF
+13;A;3,3,3,2,1,1;32076940;bestätigt;PC + PC-ANF
+13;A;3,3,4,1,1,1;10850524;bestätigt;PC + PC-ANF
+13;A;3,4,2,1,2,1;7707524;bestätigt;PC + PC-ANF
+13;A;3,4,2,2,1,1;15397771;bestätigt;PC + PC-ANF
+13;A;3,4,3,1,1,1;44489712;bestätigt;PC + PC-ANF
+13;A;3,5,2,1,1,1;9312491;bestätigt;PC + PC-ANF
+13;A;3,6,1,1,1,1;12500;bestätigt;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;4,2,2,1,2,2;1174224;bestätigt;ANUPQ + PC
+13;A;4,2,2,2,2,1;7730106;bestätigt;PC + PC-ANF
+13;A;4,2,3,1,2,1;16929312;bestätigt;PC + PC-ANF
+13;A;4,2,3,2,1,1;11876590;bestätigt;PC + PC-ANF
+13;A;4,3,2,1,2,1;59436568;bestätigt;PC + PC-ANF
+13;A;4,3,2,2,1,1;134232035;bestätigt;PC + PC-ANF
+13;A;4,3,3,1,1,1;1416487207;bestätigt;PC-ANF + Gegenweg N mit anderer Hebungszählung
+13;A;4,4,2,1,1,1;441551139;bestätigt;PC-ANF + Gegenweg N mit anderer Hebungszählung
+13;A;4,5,1,1,1,1;14310988;bestätigt;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;5,2,2,1,2,1;7701608;bestätigt;PC + PC-ANF
+13;A;5,2,2,2,1,1;3920845;bestätigt;PC + PC-ANF
+13;A;5,2,3,1,1,1;1087863805;bestätigt;PC-ANF + Paarwirkung und Linkssammlung
+13;A;5,3,2,1,1,1;1985178694;bestätigt;PC-ANF + Gegenweg N mit anderer Hebungszählung
+13;A;5,4,1,1,1,1;549101567;bestätigt;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;6,2,2,1,1,1;27515344;bestätigt;PC-ANF + Gegenweg N mit anderer Hebungszählung
+13;A;6,3,1,1,1,1;317590104;bestätigt;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;7,2,1,1,1,1;54952;bestätigt;Modul/Achsen + Achsen mit PC-ANF und Gegenweg N für Fall I
+13;A;8,1,1,1,1,1;32;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,1,2,2,2;1384;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,2,3,1;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,2,1,2;1732;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,2,2,1;5369;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,3,1,1;1614;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,2,1,2;5312;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,2,2,1;7256;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,1,1,2;6308;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,2,1,1;28618;bestätigt;ANUPQ + PC
+13;A;2,2,3,3,1,1,1;6092;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,2,1,2;9572;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,2,2,1;8308;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,1,1,2;5492;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,1,2,1;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,2,1,1;39395;bestätigt;ANUPQ + PC
+13;A;2,3,2,3,1,1,1;7476;bestätigt;ANUPQ + PC
+13;A;2,3,3,1,1,1,2;22048;bestätigt;ANUPQ + PC
+13;A;2,3,3,1,1,2,1;0;bestätigt;ANUPQ + PC
+13;A;2,3,3,1,2,1,1;81384;bestätigt;ANUPQ + PC
+13;A;2,3,3,2,1,1,1;98275;bestätigt;ANUPQ + PC
+13;A;2,3,4,1,1,1,1;13926;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,2,1,2;55104;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,2,2,1;81916;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,1,1,2;25760;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,2,1,1;187495;bestätigt;ANUPQ + PC
+13;A;3,2,3,1,1,1,2;55260;bestätigt;ANUPQ + PC
+13;A;3,2,3,1,2,1,1;288796;bestätigt;ANUPQ + PC
+13;A;3,2,3,2,1,1,1;259393;bestätigt;ANUPQ + PC
+13;A;3,3,2,1,1,1,2;113538;bestätigt;ANUPQ + PC
+13;A;3,3,2,1,2,1,1;983630;bestätigt;PC + PC-ANF
+13;A;3,3,2,2,1,1,1;876802;bestätigt;PC + PC-ANF
+13;A;3,3,3,1,1,1,1;2317035;bestätigt;PC + PC-ANF
+13;A;3,4,2,1,1,1,1;1317260;bestätigt;PC + PC-ANF
+13;A;3,5,1,1,1,1,1;25427;bestätigt;PC + PC-ANF
+13;A;4,2,2,1,1,1,2;63772;bestätigt;ANUPQ + PC
+13;A;4,2,2,1,2,1,1;465850;bestätigt;ANUPQ + PC
+13;A;4,2,2,2,1,1,1;256418;bestätigt;ANUPQ + PC
+13;A;4,2,3,1,1,1,1;1205318;bestätigt;PC + PC-ANF
+13;A;4,3,2,1,1,1,1;4010696;bestätigt;PC + PC-ANF
+13;A;4,4,1,1,1,1,1;669917;bestätigt;PC + PC-ANF
+13;A;5,2,2,1,1,1,1;282767;bestätigt;PC + PC-ANF
+13;A;5,3,1,1,1,1,1;1372075;bestätigt;PC + PC-ANF
+13;A;6,2,1,1,1,1,1;12401;bestätigt;PC + PC-ANF
+13;A;7,1,1,1,1,1,1;27;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,1,1,1,2,2;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,2,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,2,1,2,1;2161;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,2,2,1,1;3894;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,1,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,1,1,2,1;1360;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,2,1,1,1;6998;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,1,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,1,1,2,1;6192;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,2,1,1,1;7896;bestätigt;ANUPQ + PC
+13;A;2,2,3,2,1,1,1,1;10424;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,1,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,1,1,2,1;4512;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,2,1,1,1;12908;bestätigt;ANUPQ + PC
+13;A;2,3,2,2,1,1,1,1;13419;bestätigt;ANUPQ + PC
+13;A;2,3,3,1,1,1,1,1;22100;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,1,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,1,1,2,1;24032;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,2,1,1,1;122352;bestätigt;ANUPQ + PC
+13;A;3,2,2,2,1,1,1,1;68259;bestätigt;ANUPQ + PC
+13;A;3,2,3,1,1,1,1,1;89636;bestätigt;ANUPQ + PC
+13;A;3,3,2,1,1,1,1,1;299620;bestätigt;PC + PC-ANF
+13;A;3,4,1,1,1,1,1,1;15663;bestätigt;PC + PC-ANF
+13;A;4,2,2,1,1,1,1,1;128422;bestätigt;ANUPQ + PC
+13;A;4,3,1,1,1,1,1,1;54861;bestätigt;PC + PC-ANF
+13;A;5,2,1,1,1,1,1,1;3735;bestätigt;PC + PC-ANF
+13;A;6,1,1,1,1,1,1,1;23;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,1,1,1,1,1,2;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,1,1,1,2,1;0;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,1,1,2,1,1;1280;bestätigt;ANUPQ + PC
+13;A;2,2,2,1,2,1,1,1,1;4079;bestätigt;ANUPQ + PC
+13;A;2,2,2,2,1,1,1,1,1;4106;bestätigt;ANUPQ + PC
+13;A;2,2,3,1,1,1,1,1,1;2844;bestätigt;ANUPQ + PC
+13;A;2,3,2,1,1,1,1,1,1;4424;bestätigt;ANUPQ + PC
+13;A;3,2,2,1,1,1,1,1,1;13037;bestätigt;ANUPQ + PC
+13;A;3,3,1,1,1,1,1,1,1;1999;bestätigt;ANUPQ + PC
+13;A;4,2,1,1,1,1,1,1,1;766;bestätigt;ANUPQ + PC
+13;A;5,1,1,1,1,1,1,1,1;18;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,2,1,1,1,1,1,1,1;1817;bestätigt;ANUPQ + PC
+13;A;2,3,1,1,1,1,1,1,1,1;66;bestätigt;ANUPQ + PC
+13;A;3,2,1,1,1,1,1,1,1,1;279;bestätigt;ANUPQ + PC
+13;A;4,1,1,1,1,1,1,1,1,1;14;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,2,1,1,1,1,1,1,1,1,1;31;bestätigt;ANUPQ + PC
+13;A;3,1,1,1,1,1,1,1,1,1,1;9;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;2,1,1,1,1,1,1,1,1,1,1,1;5;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
+13;A;1,1,1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Burnside auf alternierenden Formen und ungeordneten Blättern
