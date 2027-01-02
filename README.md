@@ -11,8 +11,8 @@ There are **28,879,247,138,101,957,041,153,318,843** groups of order **8192** = 
 | | English | Deutsch |
 |---|---|---|
 | **Overview:** results, main ideas, where to find each proof | [Methods and guide](docs/en/Methods_and_guide_to_the_proofs_EN.pdf) (18 pages) | [Methoden und Wegweiser](docs/de/Methoden_und_Wegweiser_zu_den_Beweisen_DE.pdf) (19 Seiten) |
-| **Compute g(8192) yourself** on Windows or Linux, about half an hour with 20 threads | [`computation/`](computation) | |
-| **What was checked, and what was not** | [`CHECKS.md`](CHECKS.md) | |
+| **Compute g(8192) yourself** on Windows or Linux, about half an hour with 20 threads | [`computation/`](computation) | [`computation/`](computation): g(8192) selbst berechnen (Anleitung auf Englisch) |
+| **What was checked, and what was not** | [`CHECKS.md`](CHECKS.md) | [`CHECKS.md`](CHECKS.md): was geprüft wurde und was nicht (auf Englisch) |
 | **What does a typical group look like?** | [Comparison with a 2026 preprint](docs/en/Typical_groups.md) | [Vergleich mit einem Vorabdruck](docs/de/Typische_Gruppen.md) |
 
 ## Results
