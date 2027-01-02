@@ -4,6 +4,8 @@ The reported count for order **8192** is **28,879,247,138,101,957,041,153,318,84
 
 **Start here:** *Methods and guide to the proofs* ([English](docs/en/Methods_and_guide_to_the_proofs_EN.pdf), [Deutsch](docs/de/Methoden_und_Wegweiser_zu_den_Beweisen_DE.pdf)) gives an overview of the results, the main ideas and where to find each proof in the three repositories.
 
+**What does a typical group look like?** ([English](docs/en/Typical_groups.md), [Deutsch](docs/de/Typische_Gruppen.md)) Our exact numbers compared with a 2026 preprint on almost all finite groups.
+
 **Review status.** The proofs, programs and texts were produced almost entirely by AI systems under human direction. No mathematician has reviewed them.
 
 ## Order 8192 and three families
